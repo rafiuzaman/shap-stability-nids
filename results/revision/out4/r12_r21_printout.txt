@@ -1,0 +1,158 @@
+== R1.2/1.3 (i) same model: path (native scale) vs interventional probability, mean over seeds
+                                         J5    J10    RBO    tau
+dataset    model                                                
+CICIDS2017 DT                         0.800  0.821  0.671  0.840
+           LGBM                       1.000  0.836  0.763  0.826
+           LGBM:native-vs-prob(int)   0.967  0.788  0.748  0.823
+           LGBM:path-vs-int(logodds)  0.967  0.873  0.873  0.876
+           RF                         0.643  0.818  0.753  0.768
+           XGB                        0.933  0.809  0.752  0.801
+           XGB:native-vs-prob(int)    0.933  0.794  0.769  0.803
+           XGB:path-vs-int(logodds)   0.900  0.909  0.868  0.850
+NSL-KDD    DT                         0.595  0.730  0.820  0.858
+           LGBM                       0.833  0.727  0.929  0.917
+           LGBM:native-vs-prob(int)   0.967  0.909  0.958  0.968
+           LGBM:path-vs-int(logodds)  0.867  0.803  0.946  0.933
+           RF                         0.652  0.643  0.882  0.883
+           XGB                        0.700  0.590  0.879  0.849
+           XGB:native-vs-prob(int)    0.900  0.858  0.931  0.964
+           XGB:path-vs-int(logodds)   0.710  0.697  0.880  0.861
+UNSW-NB15  DT                         0.700  0.758  0.850  0.853
+           LGBM                       0.629  0.745  0.878  0.857
+           LGBM:native-vs-prob(int)   0.743  0.824  0.918  0.921
+           LGBM:path-vs-int(logodds)  0.735  0.727  0.875  0.882
+           RF                         0.833  0.674  0.875  0.838
+           XGB                        0.500  0.761  0.856  0.865
+           XGB:native-vs-prob(int)    0.833  0.855  0.938  0.918
+           XGB:path-vs-int(logodds)   0.524  0.742  0.843  0.861
+
+== (ii) within-detector across seeds, by space
+                        J5                 ...       tau               
+space            intnative intprob   path  ... intnative intprob   path
+dataset    model                           ...                         
+CICIDS2017 DT        0.733   0.733  1.000  ...     0.637   0.637  0.680
+           LGBM      0.933   1.000  1.000  ...     0.752   0.761  0.766
+           RF        0.553   0.553  0.586  ...     0.800   0.800  0.789
+           XGB       0.933   0.933  0.844  ...     0.759   0.774  0.774
+NSL-KDD    DT        0.602   0.602  1.000  ...     0.782   0.782  0.821
+           LGBM      0.726   0.741  0.830  ...     0.929   0.930  0.930
+           RF        0.699   0.699  0.620  ...     0.928   0.928  0.922
+           XGB       0.705   0.817  0.822  ...     0.930   0.947  0.920
+UNSW-NB15  DT        0.694   0.694  0.691  ...     0.802   0.802  0.823
+           LGBM      0.495   0.537  0.652  ...     0.771   0.807  0.777
+           RF        0.844   0.844  0.793  ...     0.876   0.876  0.868
+           XGB       0.713   0.694  0.785  ...     0.852   0.870  0.885
+
+[12 rows x 9 columns]
+
+== (iii) between families at same seed, by space
+                                   J5                 ...       tau               
+space                       intnative intprob   path  ... intnative intprob   path
+dataset    pair                                       ...                         
+CICIDS2017 DT-LightGBM          0.321   0.321  0.429  ...     0.264   0.310  0.249
+           DT-RF                0.331   0.331  0.357  ...     0.340   0.340  0.269
+           DT-XGBoost           0.321   0.339  0.500  ...     0.350   0.408  0.316
+           RF-LightGBM          0.458   0.458  0.357  ...     0.313   0.334  0.256
+           RF-XGBoost           0.440   0.482  0.357  ...     0.345   0.378  0.254
+           XGBoost-LightGBM     0.933   0.967  0.900  ...     0.653   0.668  0.656
+NSL-KDD    DT-LightGBM          0.452   0.435  0.429  ...     0.678   0.681  0.615
+           DT-RF                0.417   0.417  0.375  ...     0.667   0.667  0.606
+           DT-XGBoost           0.506   0.506  0.429  ...     0.700   0.702  0.687
+           RF-LightGBM          0.482   0.482  0.339  ...     0.799   0.818  0.740
+           RF-XGBoost           0.571   0.595  0.339  ...     0.774   0.802  0.682
+           XGBoost-LightGBM     0.643   0.571  0.619  ...     0.895   0.898  0.803
+UNSW-NB15  DT-LightGBM          0.276   0.381  0.343  ...     0.607   0.646  0.608
+           DT-RF                0.375   0.375  0.286  ...     0.522   0.522  0.501
+           DT-XGBoost           0.321   0.399  0.411  ...     0.603   0.639  0.642
+           RF-LightGBM          0.482   0.605  0.435  ...     0.567   0.605  0.544
+           RF-XGBoost           0.643   0.710  0.452  ...     0.603   0.634  0.582
+           XGBoost-LightGBM     0.573   0.581  0.768  ...     0.782   0.822  0.807
+
+[18 rows x 12 columns]
+
+== summary: mean within vs between, by space; gap with bootstrap CI over seeds
+      dataset      space  within_J5  between_J5  gap_J5  gap_J5_lo  gap_J5_hi  within_RBO  between_RBO  gap_RBO  gap_RBO_lo  gap_RBO_hi  within_tau  between_tau  gap_tau  gap_tau_lo  gap_tau_hi
+0     NSL-KDD       path      0.818       0.422   0.396      0.370      0.422       0.912        0.733    0.179       0.167       0.190       0.898        0.689    0.209       0.201       0.218
+1     NSL-KDD    intprob      0.715       0.501   0.214      0.175      0.252       0.898        0.785    0.114       0.098       0.128       0.897        0.761    0.135       0.128       0.142
+2     NSL-KDD  intnative      0.683       0.512   0.171      0.146      0.196       0.887        0.768    0.119       0.103       0.132       0.892        0.752    0.140       0.134       0.146
+3   UNSW-NB15       path      0.730       0.449   0.281      0.241      0.326       0.895        0.719    0.177       0.161       0.198       0.838        0.614    0.224       0.209       0.244
+4   UNSW-NB15    intprob      0.692       0.508   0.184      0.143      0.220       0.874        0.738    0.136       0.122       0.151       0.839        0.645    0.194       0.180       0.208
+5   UNSW-NB15  intnative      0.687       0.445   0.242      0.201      0.293       0.862        0.715    0.147       0.132       0.169       0.825        0.614    0.211       0.196       0.231
+6  CICIDS2017       path      0.858       0.483   0.374      0.355      0.392       0.904        0.544    0.361       0.350       0.370       0.752        0.333    0.419       0.406       0.432
+7  CICIDS2017    intprob      0.805       0.483   0.322      0.297      0.347       0.878        0.598    0.279       0.260       0.296       0.743        0.406    0.337       0.324       0.352
+8  CICIDS2017  intnative      0.788       0.468   0.321      0.296      0.344       0.877        0.592    0.285       0.275       0.295       0.737        0.377    0.360       0.349       0.372
+
+== change in between-family agreement (intprob - path), per dataset (per-seed means, Wilcoxon)
+NSL-KDD J5 path 0.422 -> intprob 0.501 diff +0.079 p=0.0039
+NSL-KDD RBO path 0.733 -> intprob 0.785 diff +0.052 p=0.0020
+NSL-KDD tau path 0.689 -> intprob 0.761 diff +0.072 p=0.0020
+NSL-KDD J5 path 0.422 -> intnative 0.512 diff +0.090 p=0.0020
+NSL-KDD RBO path 0.733 -> intnative 0.768 diff +0.035 p=0.0020
+NSL-KDD tau path 0.689 -> intnative 0.752 diff +0.063 p=0.0020
+NSL-KDD J5 intnative 0.512 -> intprob 0.501 diff -0.011 p=0.6250
+NSL-KDD RBO intnative 0.768 -> intprob 0.785 diff +0.017 p=0.0020
+NSL-KDD tau intnative 0.752 -> intprob 0.761 diff +0.009 p=0.0020
+UNSW-NB15 J5 path 0.449 -> intprob 0.508 diff +0.059 p=0.0078
+UNSW-NB15 RBO path 0.719 -> intprob 0.738 diff +0.019 p=0.0195
+UNSW-NB15 tau path 0.614 -> intprob 0.645 diff +0.031 p=0.0020
+UNSW-NB15 J5 path 0.449 -> intnative 0.445 diff -0.004 p=0.9766
+UNSW-NB15 RBO path 0.719 -> intnative 0.715 diff -0.004 p=0.5566
+UNSW-NB15 tau path 0.614 -> intnative 0.614 diff -0.000 p=0.8457
+UNSW-NB15 J5 intnative 0.445 -> intprob 0.508 diff +0.063 p=0.0312
+UNSW-NB15 RBO intnative 0.715 -> intprob 0.738 diff +0.023 p=0.0020
+UNSW-NB15 tau intnative 0.614 -> intprob 0.645 diff +0.031 p=0.0020
+CICIDS2017 J5 path 0.483 -> intprob 0.483 diff -0.000 p=1.0000
+CICIDS2017 RBO path 0.544 -> intprob 0.598 diff +0.055 p=0.0020
+CICIDS2017 tau path 0.333 -> intprob 0.406 diff +0.073 p=0.0020
+CICIDS2017 J5 path 0.483 -> intnative 0.468 diff -0.016 p=0.2188
+CICIDS2017 RBO path 0.544 -> intnative 0.592 diff +0.048 p=0.0020
+CICIDS2017 tau path 0.333 -> intnative 0.377 diff +0.044 p=0.0020
+CICIDS2017 J5 intnative 0.468 -> intprob 0.483 diff +0.015 p=0.5000
+CICIDS2017 RBO intnative 0.592 -> intprob 0.598 diff +0.006 p=0.4922
+CICIDS2017 tau intnative 0.377 -> intprob 0.406 diff +0.029 p=0.0020
+
+== R2.1: A-A (noise) vs A-T (shift), size-matched halves, mean over seeds
+      dataset model         filter       n  prior_A1  prior_T1  J5_AA  J5_AT  RBO_AA  RBO_AT  tau_AA  tau_AT  p_rbo  p_tau  p_rbo_holm  p_tau_holm
+0     NSL-KDD    DT            all  1000.0     0.462     0.568  1.000  0.867   0.975   0.924   0.972   0.926  0.002  0.002       0.016       0.016
+1     NSL-KDD    DT        correct   997.5     0.468     0.475  1.000  0.767   0.967   0.913   0.974   0.928  0.002  0.002       0.016       0.016
+2     NSL-KDD    DT  correct+prior   997.3     0.465     0.465  1.000  0.800   0.961   0.933   0.973   0.934  0.064  0.002       0.064       0.016
+3     NSL-KDD    DT          prior   999.0     0.465     0.465  1.000  0.933   0.965   0.920   0.975   0.935  0.004  0.002       0.016       0.016
+4     NSL-KDD  LGBM            all  1000.0     0.460     0.569  1.000  0.867   0.986   0.921   0.980   0.919  0.002  0.002       0.016       0.016
+5     NSL-KDD  LGBM        correct   997.9     0.464     0.476  1.000  0.867   0.989   0.930   0.982   0.940  0.002  0.002       0.016       0.016
+6     NSL-KDD  LGBM  correct+prior   997.5     0.465     0.465  1.000  0.933   0.991   0.926   0.983   0.937  0.002  0.002       0.016       0.016
+7     NSL-KDD  LGBM          prior   999.0     0.465     0.465  1.000  0.867   0.991   0.924   0.980   0.924  0.002  0.002       0.016       0.016
+8     NSL-KDD    RF            all  1000.0     0.464     0.572  0.967  0.776   0.984   0.933   0.973   0.927  0.002  0.002       0.016       0.016
+9     NSL-KDD    RF        correct   997.7     0.463     0.455  1.000  0.776   0.984   0.945   0.975   0.934  0.002  0.002       0.016       0.016
+10    NSL-KDD    RF  correct+prior   997.5     0.465     0.465  1.000  0.810   0.984   0.945   0.973   0.935  0.002  0.002       0.016       0.016
+11    NSL-KDD    RF          prior   999.0     0.465     0.465  1.000  0.810   0.987   0.938   0.972   0.934  0.002  0.002       0.016       0.016
+12    NSL-KDD   XGB            all  1000.0     0.466     0.567  0.933  0.800   0.986   0.923   0.985   0.916  0.002  0.002       0.016       0.016
+13    NSL-KDD   XGB        correct   998.6     0.462     0.476  1.000  1.000   0.991   0.931   0.986   0.927  0.002  0.002       0.016       0.016
+14    NSL-KDD   XGB  correct+prior   998.2     0.465     0.465  0.967  1.000   0.993   0.931   0.987   0.928  0.002  0.002       0.016       0.016
+15    NSL-KDD   XGB          prior   999.0     0.465     0.465  0.967  0.800   0.991   0.914   0.988   0.911  0.002  0.002       0.016       0.016
+16  UNSW-NB15    DT            all  1000.0     0.486     0.369  0.967  0.700   0.972   0.930   0.959   0.921  0.004  0.002       0.016       0.016
+17  UNSW-NB15    DT        correct   910.7     0.480     0.403  0.900  0.667   0.967   0.923   0.951   0.924  0.002  0.006       0.016       0.016
+18  UNSW-NB15    DT  correct+prior   910.6     0.483     0.483  0.900  0.700   0.969   0.919   0.955   0.920  0.002  0.004       0.016       0.016
+19  UNSW-NB15    DT          prior   999.0     0.487     0.487  0.967  0.767   0.974   0.938   0.955   0.925  0.004  0.004       0.016       0.016
+20  UNSW-NB15  LGBM            all  1000.0     0.490     0.360  1.000  0.867   0.984   0.963   0.972   0.947  0.002  0.004       0.016       0.016
+21  UNSW-NB15  LGBM        correct   938.9     0.497     0.435  0.933  0.867   0.979   0.951   0.969   0.949  0.002  0.002       0.016       0.016
+22  UNSW-NB15  LGBM  correct+prior   938.7     0.495     0.495  1.000  0.900   0.976   0.956   0.967   0.943  0.020  0.002       0.041       0.016
+23  UNSW-NB15  LGBM          prior   999.0     0.487     0.487  0.967  0.900   0.984   0.952   0.969   0.941  0.002  0.002       0.016       0.016
+24  UNSW-NB15    RF            all  1000.0     0.487     0.368  0.900  0.800   0.989   0.956   0.981   0.949  0.004  0.002       0.016       0.016
+25  UNSW-NB15    RF        correct   934.3     0.496     0.438  1.000  0.767   0.990   0.961   0.981   0.949  0.002  0.002       0.016       0.016
+26  UNSW-NB15    RF  correct+prior   934.2     0.503     0.503  1.000  0.800   0.990   0.964   0.979   0.949  0.002  0.002       0.016       0.016
+27  UNSW-NB15    RF          prior   999.0     0.487     0.487  0.933  0.767   0.991   0.945   0.981   0.952  0.004  0.002       0.016       0.016
+28  UNSW-NB15   XGB            all  1000.0     0.495     0.367  1.000  0.867   0.977   0.959   0.972   0.947  0.064  0.010       0.064       0.016
+29  UNSW-NB15   XGB        correct   937.0     0.495     0.434  0.933  0.933   0.972   0.956   0.969   0.944  0.037  0.002       0.037       0.016
+30  UNSW-NB15   XGB  correct+prior   936.8     0.495     0.495  0.967  0.900   0.976   0.958   0.972   0.943  0.014  0.004       0.041       0.016
+31  UNSW-NB15   XGB          prior   999.0     0.487     0.487  1.000  0.800   0.983   0.948   0.971   0.938  0.010  0.002       0.016       0.016
+
+Accuracy A/T:                   accA   accT
+dataset   model              
+NSL-KDD   DT     0.998  0.798
+          LGBM   0.998  0.796
+          RF     0.998  0.776
+          XGB    0.999  0.802
+UNSW-NB15 DT     0.911  0.818
+          LGBM   0.939  0.824
+          RF     0.935  0.816
+          XGB    0.937  0.822

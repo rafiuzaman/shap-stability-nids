@@ -1,0 +1,7 @@
+Cross-machine check, 18 Dec 2026 (P12 revision, seeds 52-71)
+NSL-KDD and UNSW-NB15 seeds 52-71 were run twice: in the cloud workspace (2 cores) and on VM LP (8 cores), same package versions.
+DT, RF and XGBoost: identical (relative difference 0).
+LightGBM: max relative difference 0.0035 (NSL-KDD) and 0.21 (UNSW-NB15, on low-importance features); all 480 top-5 sets identical.
+Cause: LightGBM (n_jobs=-1) sums histograms in parallel, so floating-point results depend on the thread count.
+The analysis uses the cloud run for NSL-KDD/UNSW-NB15 and the VM LP run for CICIDS2017.
+Repository README should state: LightGBM values reproduce to round-off only with the same number of threads.

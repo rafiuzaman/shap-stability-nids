@@ -1,0 +1,159 @@
+2026-11-04 20:42:35  ======================================================================
+2026-11-04 20:42:35  Paper 12 v2.0 run started | quick=False | seeds=[42, 43, 44, 45, 46, 47, 48, 49, 50, 51] | versions {'shap': '0.54.1', 'xgboost': '3.4.1', 'lightgbm': '4.7.0', 'sklearn': '1.9.1'} | sleep blocked: False
+2026-11-04 20:42:35  Results: /home/rafi/p12run/Paper12/results_v2.0
+2026-11-04 20:42:35  Loading data
+2026-11-04 20:42:36    NSL-KDD    features=40  train=100771 (attack 0.465)  held-out=25193  test=22541  samples={'A': 2000, 'B': 2000, 'T': 2000}
+2026-11-04 20:42:38    UNSW-NB15  features=42  train=81015 (attack 0.488)  held-out=20254  test=53952  samples={'A': 2000, 'B': 2000, 'T': 2000}
+2026-11-04 20:42:38    Reading CICIDS 2017 from /home/rafi/p12run/Paper7/cicids2017_cleaned.csv
+2026-11-04 20:43:20    CICIDS2017 features=52  train=240000 (attack 0.170)  held-out=60000  test=-  samples={'A': 2000, 'B': 2000}
+2026-11-04 20:43:20  [seed 42] starting
+2026-11-04 20:43:21  [seed 42] NSL-KDD    DT   fit 0.8s  SHAP 0.6s  held-out F1(attack)=0.9981
+2026-11-04 20:45:10  [seed 42] NSL-KDD    RF   fit 7.4s  SHAP 101.0s  held-out F1(attack)=0.9982
+2026-11-04 20:45:15  [seed 42] NSL-KDD    XGB  fit 3.1s  SHAP 2.0s  held-out F1(attack)=0.9992
+2026-11-04 20:45:28  [seed 42] NSL-KDD    LGBM fit 2.6s  SHAP 9.2s  held-out F1(attack)=0.9993
+2026-11-04 20:45:40  [seed 42] UNSW-NB15  DT   fit 1.5s  SHAP 10.6s  held-out F1(attack)=0.9083
+2026-11-04 20:52:49  [seed 42] UNSW-NB15  RF   fit 9.6s  SHAP 419.0s  held-out F1(attack)=0.9243
+2026-11-04 20:52:56  [seed 42] UNSW-NB15  XGB  fit 3.1s  SHAP 3.1s  held-out F1(attack)=0.9291
+2026-11-04 20:53:09  [seed 42] UNSW-NB15  LGBM fit 2.5s  SHAP 9.8s  held-out F1(attack)=0.9304
+2026-11-04 20:53:19  [seed 42] CICIDS2017 DT   fit 9.6s  SHAP 1.1s  held-out F1(attack)=0.9958
+2026-11-04 20:55:41  [seed 42] CICIDS2017 RF   fit 57.2s  SHAP 83.6s  held-out F1(attack)=0.9943
+2026-11-04 20:55:54  [seed 42] CICIDS2017 XGB  fit 11.5s  SHAP 1.7s  held-out F1(attack)=0.9978
+2026-11-04 20:56:12  [seed 42] CICIDS2017 LGBM fit 11.4s  SHAP 5.4s  held-out F1(attack)=0.9972
+2026-11-04 20:56:12  [seed 42] finished in 12.9 min
+2026-11-04 20:56:12  Summary needs at least 2 finished seeds (have 1)
+2026-11-04 20:56:12  [seed 43] starting
+2026-11-04 20:56:13  [seed 43] NSL-KDD    DT   fit 0.9s  SHAP 0.6s  held-out F1(attack)=0.9977
+2026-11-04 20:58:00  [seed 43] NSL-KDD    RF   fit 7.2s  SHAP 99.0s  held-out F1(attack)=0.9982
+2026-11-04 20:58:05  [seed 43] NSL-KDD    XGB  fit 3.1s  SHAP 2.1s  held-out F1(attack)=0.9992
+2026-11-04 20:58:18  [seed 43] NSL-KDD    LGBM fit 2.7s  SHAP 9.2s  held-out F1(attack)=0.9993
+2026-11-04 20:58:31  [seed 43] UNSW-NB15  DT   fit 1.4s  SHAP 11.7s  held-out F1(attack)=0.9070
+2026-11-04 21:05:17  [seed 43] UNSW-NB15  RF   fit 8.9s  SHAP 396.3s  held-out F1(attack)=0.9251
+2026-11-04 21:05:23  [seed 43] UNSW-NB15  XGB  fit 3.1s  SHAP 3.1s  held-out F1(attack)=0.9303
+2026-11-04 21:05:36  [seed 43] UNSW-NB15  LGBM fit 2.6s  SHAP 9.6s  held-out F1(attack)=0.9308
+2026-11-04 21:05:48  [seed 43] CICIDS2017 DT   fit 10.2s  SHAP 1.2s  held-out F1(attack)=0.9943
+2026-11-04 21:08:10  [seed 43] CICIDS2017 RF   fit 56.9s  SHAP 85.0s  held-out F1(attack)=0.9945
+2026-11-04 21:08:23  [seed 43] CICIDS2017 XGB  fit 11.1s  SHAP 1.5s  held-out F1(attack)=0.9978
+2026-11-04 21:08:38  [seed 43] CICIDS2017 LGBM fit 9.0s  SHAP 5.4s  held-out F1(attack)=0.9975
+2026-11-04 21:08:38  [seed 43] finished in 12.4 min
+2026-11-04 21:08:45  Summary updated from 2 seeds: /home/rafi/p12run/Paper12/results_v2.0/summary
+2026-11-04 21:08:45  [seed 44] starting
+2026-11-04 21:08:47  [seed 44] NSL-KDD    DT   fit 1.0s  SHAP 0.6s  held-out F1(attack)=0.9974
+2026-11-04 21:10:39  [seed 44] NSL-KDD    RF   fit 7.2s  SHAP 104.4s  held-out F1(attack)=0.9980
+2026-11-04 21:10:44  [seed 44] NSL-KDD    XGB  fit 3.3s  SHAP 2.2s  held-out F1(attack)=0.9993
+2026-11-04 21:10:58  [seed 44] NSL-KDD    LGBM fit 2.9s  SHAP 10.0s  held-out F1(attack)=0.9993
+2026-11-04 21:11:12  [seed 44] UNSW-NB15  DT   fit 1.4s  SHAP 12.2s  held-out F1(attack)=0.9061
+2026-11-04 21:18:00  [seed 44] UNSW-NB15  RF   fit 9.1s  SHAP 398.5s  held-out F1(attack)=0.9238
+2026-11-04 21:18:07  [seed 44] UNSW-NB15  XGB  fit 3.3s  SHAP 3.5s  held-out F1(attack)=0.9313
+2026-11-04 21:18:20  [seed 44] UNSW-NB15  LGBM fit 2.9s  SHAP 9.7s  held-out F1(attack)=0.9301
+2026-11-04 21:18:32  [seed 44] CICIDS2017 DT   fit 9.4s  SHAP 1.2s  held-out F1(attack)=0.9946
+2026-11-04 21:21:00  [seed 44] CICIDS2017 RF   fit 56.6s  SHAP 91.9s  held-out F1(attack)=0.9946
+2026-11-04 21:21:14  [seed 44] CICIDS2017 XGB  fit 11.4s  SHAP 1.5s  held-out F1(attack)=0.9979
+2026-11-04 21:21:32  [seed 44] CICIDS2017 LGBM fit 12.6s  SHAP 5.4s  held-out F1(attack)=0.9976
+2026-11-04 21:21:32  [seed 44] finished in 12.8 min
+2026-11-04 21:21:40  Summary updated from 3 seeds: /home/rafi/p12run/Paper12/results_v2.0/summary
+2026-11-04 21:21:40  [seed 45] starting
+2026-11-04 21:21:41  [seed 45] NSL-KDD    DT   fit 0.9s  SHAP 0.6s  held-out F1(attack)=0.9977
+2026-11-04 21:23:28  [seed 45] NSL-KDD    RF   fit 7.7s  SHAP 98.8s  held-out F1(attack)=0.9982
+2026-11-04 21:23:33  [seed 45] NSL-KDD    XGB  fit 2.9s  SHAP 2.0s  held-out F1(attack)=0.9991
+2026-11-04 21:23:47  [seed 45] NSL-KDD    LGBM fit 2.5s  SHAP 10.0s  held-out F1(attack)=0.9993
+2026-11-04 21:24:00  [seed 45] UNSW-NB15  DT   fit 1.5s  SHAP 11.5s  held-out F1(attack)=0.9061
+2026-11-04 21:30:43  [seed 45] UNSW-NB15  RF   fit 9.5s  SHAP 393.0s  held-out F1(attack)=0.9249
+2026-11-04 21:30:49  [seed 45] UNSW-NB15  XGB  fit 3.0s  SHAP 3.1s  held-out F1(attack)=0.9294
+2026-11-04 21:31:11  [seed 45] UNSW-NB15  LGBM fit 2.5s  SHAP 18.5s  held-out F1(attack)=0.9300
+2026-11-04 21:31:25  [seed 45] CICIDS2017 DT   fit 11.6s  SHAP 1.2s  held-out F1(attack)=0.9947
+2026-11-04 21:33:45  [seed 45] CICIDS2017 RF   fit 57.0s  SHAP 82.6s  held-out F1(attack)=0.9948
+2026-11-04 21:33:58  [seed 45] CICIDS2017 XGB  fit 11.3s  SHAP 1.6s  held-out F1(attack)=0.9978
+2026-11-04 21:34:16  [seed 45] CICIDS2017 LGBM fit 11.9s  SHAP 5.3s  held-out F1(attack)=0.9975
+2026-11-04 21:34:16  [seed 45] finished in 12.6 min
+2026-11-04 21:34:24  Summary updated from 4 seeds: /home/rafi/p12run/Paper12/results_v2.0/summary
+2026-11-04 21:34:24  [seed 46] starting
+2026-11-04 21:34:25  [seed 46] NSL-KDD    DT   fit 0.9s  SHAP 0.7s  held-out F1(attack)=0.9981
+2026-11-04 21:36:05  [seed 46] NSL-KDD    RF   fit 6.8s  SHAP 93.1s  held-out F1(attack)=0.9982
+2026-11-04 21:36:11  [seed 46] NSL-KDD    XGB  fit 2.9s  SHAP 2.0s  held-out F1(attack)=0.9994
+2026-11-04 21:36:23  [seed 46] NSL-KDD    LGBM fit 2.5s  SHAP 9.4s  held-out F1(attack)=0.9994
+2026-11-04 21:36:37  [seed 46] UNSW-NB15  DT   fit 1.5s  SHAP 12.5s  held-out F1(attack)=0.9007
+2026-11-04 21:43:31  [seed 46] UNSW-NB15  RF   fit 8.9s  SHAP 404.1s  held-out F1(attack)=0.9241
+2026-11-04 21:43:37  [seed 46] UNSW-NB15  XGB  fit 3.0s  SHAP 3.1s  held-out F1(attack)=0.9310
+2026-11-04 21:43:51  [seed 46] UNSW-NB15  LGBM fit 2.6s  SHAP 10.3s  held-out F1(attack)=0.9300
+2026-11-04 21:44:02  [seed 46] CICIDS2017 DT   fit 9.7s  SHAP 1.2s  held-out F1(attack)=0.9952
+2026-11-04 21:46:19  [seed 46] CICIDS2017 RF   fit 56.4s  SHAP 80.2s  held-out F1(attack)=0.9945
+2026-11-04 21:46:31  [seed 46] CICIDS2017 XGB  fit 10.8s  SHAP 1.5s  held-out F1(attack)=0.9977
+2026-11-04 21:46:46  [seed 46] CICIDS2017 LGBM fit 8.9s  SHAP 5.4s  held-out F1(attack)=0.9969
+2026-11-04 21:46:46  [seed 46] finished in 12.4 min
+2026-11-04 21:46:54  Summary updated from 5 seeds: /home/rafi/p12run/Paper12/results_v2.0/summary
+2026-11-04 21:46:54  [seed 47] starting
+2026-11-04 21:46:55  [seed 47] NSL-KDD    DT   fit 0.9s  SHAP 0.7s  held-out F1(attack)=0.9974
+2026-11-04 21:48:38  [seed 47] NSL-KDD    RF   fit 7.2s  SHAP 94.5s  held-out F1(attack)=0.9980
+2026-11-04 21:48:43  [seed 47] NSL-KDD    XGB  fit 2.9s  SHAP 1.9s  held-out F1(attack)=0.9991
+2026-11-04 21:48:55  [seed 47] NSL-KDD    LGBM fit 2.5s  SHAP 9.4s  held-out F1(attack)=0.9994
+2026-11-04 21:49:07  [seed 47] UNSW-NB15  DT   fit 1.3s  SHAP 10.3s  held-out F1(attack)=0.9051
+2026-11-04 21:55:52  [seed 47] UNSW-NB15  RF   fit 8.7s  SHAP 395.5s  held-out F1(attack)=0.9242
+2026-11-04 21:55:59  [seed 47] UNSW-NB15  XGB  fit 3.5s  SHAP 3.3s  held-out F1(attack)=0.9306
+2026-11-04 21:56:13  [seed 47] UNSW-NB15  LGBM fit 2.7s  SHAP 10.2s  held-out F1(attack)=0.9298
+2026-11-04 21:56:23  [seed 47] CICIDS2017 DT   fit 9.4s  SHAP 1.2s  held-out F1(attack)=0.9949
+2026-11-04 21:58:38  [seed 47] CICIDS2017 RF   fit 54.1s  SHAP 80.1s  held-out F1(attack)=0.9945
+2026-11-04 21:58:50  [seed 47] CICIDS2017 XGB  fit 10.8s  SHAP 1.5s  held-out F1(attack)=0.9978
+2026-11-04 21:59:07  [seed 47] CICIDS2017 LGBM fit 10.3s  SHAP 5.3s  held-out F1(attack)=0.9976
+2026-11-04 21:59:07  [seed 47] finished in 12.2 min
+2026-11-04 21:59:15  Summary updated from 6 seeds: /home/rafi/p12run/Paper12/results_v2.0/summary
+2026-11-04 21:59:15  [seed 48] starting
+2026-11-04 21:59:16  [seed 48] NSL-KDD    DT   fit 0.9s  SHAP 0.7s  held-out F1(attack)=0.9976
+2026-11-04 22:00:56  [seed 48] NSL-KDD    RF   fit 6.9s  SHAP 92.6s  held-out F1(attack)=0.9982
+2026-11-04 22:01:01  [seed 48] NSL-KDD    XGB  fit 2.9s  SHAP 2.0s  held-out F1(attack)=0.9991
+2026-11-04 22:01:13  [seed 48] NSL-KDD    LGBM fit 2.5s  SHAP 9.2s  held-out F1(attack)=0.9992
+2026-11-04 22:01:24  [seed 48] UNSW-NB15  DT   fit 1.5s  SHAP 9.3s  held-out F1(attack)=0.9071
+2026-11-04 22:08:02  [seed 48] UNSW-NB15  RF   fit 8.7s  SHAP 388.4s  held-out F1(attack)=0.9253
+2026-11-04 22:08:09  [seed 48] UNSW-NB15  XGB  fit 3.3s  SHAP 3.4s  held-out F1(attack)=0.9305
+2026-11-04 22:08:22  [seed 48] UNSW-NB15  LGBM fit 2.8s  SHAP 9.4s  held-out F1(attack)=0.9302
+2026-11-04 22:08:32  [seed 48] CICIDS2017 DT   fit 8.7s  SHAP 1.1s  held-out F1(attack)=0.9954
+2026-11-04 22:10:46  [seed 48] CICIDS2017 RF   fit 53.1s  SHAP 80.4s  held-out F1(attack)=0.9946
+2026-11-04 22:10:59  [seed 48] CICIDS2017 XGB  fit 11.0s  SHAP 1.5s  held-out F1(attack)=0.9977
+2026-11-04 22:11:16  [seed 48] CICIDS2017 LGBM fit 11.7s  SHAP 5.3s  held-out F1(attack)=0.9971
+2026-11-04 22:11:16  [seed 48] finished in 12.0 min
+2026-11-04 22:11:25  Summary updated from 7 seeds: /home/rafi/p12run/Paper12/results_v2.0/summary
+2026-11-04 22:11:25  [seed 49] starting
+2026-11-04 22:11:27  [seed 49] NSL-KDD    DT   fit 0.9s  SHAP 0.7s  held-out F1(attack)=0.9977
+2026-11-04 22:13:18  [seed 49] NSL-KDD    RF   fit 6.9s  SHAP 103.9s  held-out F1(attack)=0.9982
+2026-11-04 22:13:23  [seed 49] NSL-KDD    XGB  fit 3.0s  SHAP 1.9s  held-out F1(attack)=0.9991
+2026-11-04 22:13:35  [seed 49] NSL-KDD    LGBM fit 2.5s  SHAP 9.2s  held-out F1(attack)=0.9991
+2026-11-04 22:13:49  [seed 49] UNSW-NB15  DT   fit 1.4s  SHAP 12.3s  held-out F1(attack)=0.9005
+2026-11-04 22:20:14  [seed 49] UNSW-NB15  RF   fit 9.2s  SHAP 375.0s  held-out F1(attack)=0.9248
+2026-11-04 22:20:20  [seed 49] UNSW-NB15  XGB  fit 3.1s  SHAP 3.2s  held-out F1(attack)=0.9302
+2026-11-04 22:20:33  [seed 49] UNSW-NB15  LGBM fit 2.5s  SHAP 9.6s  held-out F1(attack)=0.9312
+2026-11-04 22:20:43  [seed 49] CICIDS2017 DT   fit 8.8s  SHAP 1.0s  held-out F1(attack)=0.9953
+2026-11-04 22:23:13  [seed 49] CICIDS2017 RF   fit 52.1s  SHAP 97.0s  held-out F1(attack)=0.9942
+2026-11-04 22:23:26  [seed 49] CICIDS2017 XGB  fit 11.1s  SHAP 1.5s  held-out F1(attack)=0.9978
+2026-11-04 22:23:42  [seed 49] CICIDS2017 LGBM fit 10.4s  SHAP 5.3s  held-out F1(attack)=0.9970
+2026-11-04 22:23:42  [seed 49] finished in 12.3 min
+2026-11-04 22:23:52  Summary updated from 8 seeds: /home/rafi/p12run/Paper12/results_v2.0/summary
+2026-11-04 22:23:52  [seed 50] starting
+2026-11-04 22:23:53  [seed 50] NSL-KDD    DT   fit 1.0s  SHAP 0.7s  held-out F1(attack)=0.9975
+2026-11-04 22:25:33  [seed 50] NSL-KDD    RF   fit 8.1s  SHAP 91.6s  held-out F1(attack)=0.9980
+2026-11-04 22:25:38  [seed 50] NSL-KDD    XGB  fit 2.8s  SHAP 1.9s  held-out F1(attack)=0.9993
+2026-11-04 22:25:51  [seed 50] NSL-KDD    LGBM fit 2.5s  SHAP 9.7s  held-out F1(attack)=0.9993
+2026-11-04 22:26:04  [seed 50] UNSW-NB15  DT   fit 1.5s  SHAP 11.6s  held-out F1(attack)=0.9062
+2026-11-04 22:32:25  [seed 50] UNSW-NB15  RF   fit 9.5s  SHAP 371.1s  held-out F1(attack)=0.9255
+2026-11-04 22:32:32  [seed 50] UNSW-NB15  XGB  fit 3.0s  SHAP 3.1s  held-out F1(attack)=0.9293
+2026-11-04 22:32:45  [seed 50] UNSW-NB15  LGBM fit 2.5s  SHAP 9.5s  held-out F1(attack)=0.9308
+2026-11-04 22:33:03  [seed 50] CICIDS2017 DT   fit 9.1s  SHAP 4.1s  held-out F1(attack)=0.9947
+2026-11-04 22:35:57  [seed 50] CICIDS2017 RF   fit 91.2s  SHAP 82.5s  held-out F1(attack)=0.9943
+2026-11-04 22:36:10  [seed 50] CICIDS2017 XGB  fit 11.5s  SHAP 1.6s  held-out F1(attack)=0.9977
+2026-11-04 22:36:27  [seed 50] CICIDS2017 LGBM fit 10.8s  SHAP 5.4s  held-out F1(attack)=0.9971
+2026-11-04 22:36:27  [seed 50] finished in 12.6 min
+2026-11-04 22:36:35  Summary updated from 9 seeds: /home/rafi/p12run/Paper12/results_v2.0/summary
+2026-11-04 22:36:35  [seed 51] starting
+2026-11-04 22:36:37  [seed 51] NSL-KDD    DT   fit 0.9s  SHAP 0.7s  held-out F1(attack)=0.9982
+2026-11-04 22:38:19  [seed 51] NSL-KDD    RF   fit 7.0s  SHAP 94.5s  held-out F1(attack)=0.9982
+2026-11-04 22:38:24  [seed 51] NSL-KDD    XGB  fit 3.0s  SHAP 2.0s  held-out F1(attack)=0.9993
+2026-11-04 22:38:37  [seed 51] NSL-KDD    LGBM fit 2.9s  SHAP 9.3s  held-out F1(attack)=0.9993
+2026-11-04 22:38:50  [seed 51] UNSW-NB15  DT   fit 1.3s  SHAP 12.2s  held-out F1(attack)=0.9064
+2026-11-04 22:45:32  [seed 51] UNSW-NB15  RF   fit 8.9s  SHAP 392.3s  held-out F1(attack)=0.9248
+2026-11-04 22:45:38  [seed 51] UNSW-NB15  XGB  fit 3.0s  SHAP 3.1s  held-out F1(attack)=0.9299
+2026-11-04 22:45:52  [seed 51] UNSW-NB15  LGBM fit 2.8s  SHAP 9.8s  held-out F1(attack)=0.9301
+2026-11-04 22:46:03  [seed 51] CICIDS2017 DT   fit 9.5s  SHAP 1.1s  held-out F1(attack)=0.9953
+2026-11-04 22:48:15  [seed 51] CICIDS2017 RF   fit 54.3s  SHAP 77.7s  held-out F1(attack)=0.9948
+2026-11-04 22:48:28  [seed 51] CICIDS2017 XGB  fit 10.7s  SHAP 1.5s  held-out F1(attack)=0.9978
+2026-11-04 22:48:42  [seed 51] CICIDS2017 LGBM fit 8.7s  SHAP 5.3s  held-out F1(attack)=0.9974
+2026-11-04 22:48:42  [seed 51] finished in 12.1 min
+2026-11-04 22:48:52  Summary updated from 10 seeds: /home/rafi/p12run/Paper12/results_v2.0/summary
+2026-11-04 22:48:52  All done in 125.5 min. Summary: /home/rafi/p12run/Paper12/results_v2.0/summary

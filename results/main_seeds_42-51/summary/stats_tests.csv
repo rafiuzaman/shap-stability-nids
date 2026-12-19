@@ -1,0 +1,224 @@
+comparison,dataset,metric,detail,p,p_holm,"significant (Holm, 0.05)"
+(a) Friedman across models,NSL-KDD,jaccard@5,"DT, RF, XGBoost, LightGBM",0.0,0.0,True
+(a) model vs model,NSL-KDD,jaccard@5,DT vs RF (median diff 0.386),0.00195,0.01172,True
+(a) model vs model,NSL-KDD,jaccard@5,DT vs XGBoost (median diff 0.148),0.00195,0.01172,True
+(a) model vs model,NSL-KDD,jaccard@5,DT vs LightGBM (median diff 0.111),0.00195,0.01172,True
+(a) model vs model,NSL-KDD,jaccard@5,RF vs XGBoost (median diff -0.220),0.00195,0.01172,True
+(a) model vs model,NSL-KDD,jaccard@5,RF vs LightGBM (median diff -0.225),0.00195,0.01172,True
+(a) model vs model,NSL-KDD,jaccard@5,XGBoost vs LightGBM (median diff -0.037),1.0,1.0,False
+(a) model vs random,NSL-KDD,jaccard@5,DT > random 0.071,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,jaccard@5,RF > random 0.071,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,jaccard@5,XGBoost > random 0.071,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,jaccard@5,LightGBM > random 0.071,0.00098,0.00391,True
+(a) Friedman across models,NSL-KDD,jaccard@10,"DT, RF, XGBoost, LightGBM",0.00575,0.00575,True
+(a) model vs model,NSL-KDD,jaccard@10,DT vs RF (median diff -0.118),0.00391,0.02344,True
+(a) model vs model,NSL-KDD,jaccard@10,DT vs XGBoost (median diff -0.081),0.00391,0.02344,True
+(a) model vs model,NSL-KDD,jaccard@10,DT vs LightGBM (median diff -0.118),0.01758,0.07031,False
+(a) model vs model,NSL-KDD,jaccard@10,RF vs XGBoost (median diff 0.020),0.19922,0.59766,False
+(a) model vs model,NSL-KDD,jaccard@10,RF vs LightGBM (median diff 0.000),0.625,1.0,False
+(a) model vs model,NSL-KDD,jaccard@10,XGBoost vs LightGBM (median diff -0.020),0.69141,1.0,False
+(a) model vs random,NSL-KDD,jaccard@10,DT > random 0.147,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,jaccard@10,RF > random 0.147,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,jaccard@10,XGBoost > random 0.147,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,jaccard@10,LightGBM > random 0.147,0.00098,0.00391,True
+(a) Friedman across models,NSL-KDD,jaccard@20,"DT, RF, XGBoost, LightGBM",0.01938,0.01938,True
+(a) model vs model,NSL-KDD,jaccard@20,DT vs RF (median diff -0.040),0.00586,0.03516,True
+(a) model vs model,NSL-KDD,jaccard@20,DT vs XGBoost (median diff -0.030),0.02344,0.11719,False
+(a) model vs model,NSL-KDD,jaccard@20,DT vs LightGBM (median diff -0.005),0.91016,0.96875,False
+(a) model vs model,NSL-KDD,jaccard@20,RF vs XGBoost (median diff 0.010),0.48438,0.96875,False
+(a) model vs model,NSL-KDD,jaccard@20,RF vs LightGBM (median diff 0.030),0.02734,0.11719,False
+(a) model vs model,NSL-KDD,jaccard@20,XGBoost vs LightGBM (median diff 0.020),0.03516,0.11719,False
+(a) model vs random,NSL-KDD,jaccard@20,DT > random 0.335,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,jaccard@20,RF > random 0.335,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,jaccard@20,XGBoost > random 0.335,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,jaccard@20,LightGBM > random 0.335,0.00098,0.00391,True
+(a) Friedman across models,NSL-KDD,rbo,"DT, RF, XGBoost, LightGBM",2e-05,2e-05,True
+(a) model vs model,NSL-KDD,rbo,DT vs RF (median diff 0.023),0.06445,0.12891,False
+(a) model vs model,NSL-KDD,rbo,DT vs XGBoost (median diff -0.029),0.00195,0.01172,True
+(a) model vs model,NSL-KDD,rbo,DT vs LightGBM (median diff -0.004),0.49219,0.49219,False
+(a) model vs model,NSL-KDD,rbo,RF vs XGBoost (median diff -0.052),0.00195,0.01172,True
+(a) model vs model,NSL-KDD,rbo,RF vs LightGBM (median diff -0.016),0.00195,0.01172,True
+(a) model vs model,NSL-KDD,rbo,XGBoost vs LightGBM (median diff 0.027),0.00195,0.01172,True
+(a) model vs random,NSL-KDD,rbo,DT > random 0.244,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,rbo,RF > random 0.244,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,rbo,XGBoost > random 0.244,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,rbo,LightGBM > random 0.244,0.00098,0.00391,True
+(a) Friedman across models,NSL-KDD,kendall_tau,"DT, RF, XGBoost, LightGBM",4e-05,4e-05,True
+(a) model vs model,NSL-KDD,kendall_tau,DT vs RF (median diff -0.095),0.00195,0.01172,True
+(a) model vs model,NSL-KDD,kendall_tau,DT vs XGBoost (median diff -0.095),0.00195,0.01172,True
+(a) model vs model,NSL-KDD,kendall_tau,DT vs LightGBM (median diff -0.108),0.00195,0.01172,True
+(a) model vs model,NSL-KDD,kendall_tau,RF vs XGBoost (median diff 0.004),0.43164,0.43164,False
+(a) model vs model,NSL-KDD,kendall_tau,RF vs LightGBM (median diff -0.010),0.03711,0.07422,False
+(a) model vs model,NSL-KDD,kendall_tau,XGBoost vs LightGBM (median diff -0.010),0.00391,0.01172,True
+(a) model vs random,NSL-KDD,kendall_tau,DT > random -0.003,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,kendall_tau,RF > random -0.003,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,kendall_tau,XGBoost > random -0.003,0.00098,0.00391,True
+(a) model vs random,NSL-KDD,kendall_tau,LightGBM > random -0.003,0.00098,0.00391,True
+(a) Friedman across models,UNSW-NB15,jaccard@5,"DT, RF, XGBoost, LightGBM",0.00132,0.00132,True
+(a) model vs model,UNSW-NB15,jaccard@5,DT vs RF (median diff -0.127),0.01562,0.04688,True
+(a) model vs model,UNSW-NB15,jaccard@5,DT vs XGBoost (median diff -0.090),0.00391,0.01953,True
+(a) model vs model,UNSW-NB15,jaccard@5,DT vs LightGBM (median diff -0.026),0.61133,1.0,False
+(a) model vs model,UNSW-NB15,jaccard@5,RF vs XGBoost (median diff 0.037),1.0,1.0,False
+(a) model vs model,UNSW-NB15,jaccard@5,RF vs LightGBM (median diff 0.101),0.00586,0.02344,True
+(a) model vs model,UNSW-NB15,jaccard@5,XGBoost vs LightGBM (median diff 0.147),0.00195,0.01172,True
+(a) model vs random,UNSW-NB15,jaccard@5,DT > random 0.072,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,jaccard@5,RF > random 0.072,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,jaccard@5,XGBoost > random 0.072,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,jaccard@5,LightGBM > random 0.072,0.00098,0.00391,True
+(a) Friedman across models,UNSW-NB15,jaccard@10,"DT, RF, XGBoost, LightGBM",1e-05,1e-05,True
+(a) model vs model,UNSW-NB15,jaccard@10,DT vs RF (median diff -0.168),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,jaccard@10,DT vs XGBoost (median diff -0.098),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,jaccard@10,DT vs LightGBM (median diff 0.102),0.00586,0.01172,True
+(a) model vs model,UNSW-NB15,jaccard@10,RF vs XGBoost (median diff 0.061),0.08398,0.08398,False
+(a) model vs model,UNSW-NB15,jaccard@10,RF vs LightGBM (median diff 0.207),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,jaccard@10,XGBoost vs LightGBM (median diff 0.189),0.00195,0.01172,True
+(a) model vs random,UNSW-NB15,jaccard@10,DT > random 0.139,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,jaccard@10,RF > random 0.139,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,jaccard@10,XGBoost > random 0.139,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,jaccard@10,LightGBM > random 0.139,0.00098,0.00391,True
+(a) Friedman across models,UNSW-NB15,jaccard@20,"DT, RF, XGBoost, LightGBM",2e-05,2e-05,True
+(a) model vs model,UNSW-NB15,jaccard@20,DT vs RF (median diff -0.098),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,jaccard@20,DT vs XGBoost (median diff -0.101),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,jaccard@20,DT vs LightGBM (median diff 0.026),0.27539,0.55078,False
+(a) model vs model,UNSW-NB15,jaccard@20,RF vs XGBoost (median diff -0.010),1.0,1.0,False
+(a) model vs model,UNSW-NB15,jaccard@20,RF vs LightGBM (median diff 0.112),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,jaccard@20,XGBoost vs LightGBM (median diff 0.116),0.00195,0.01172,True
+(a) model vs random,UNSW-NB15,jaccard@20,DT > random 0.316,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,jaccard@20,RF > random 0.316,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,jaccard@20,XGBoost > random 0.316,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,jaccard@20,LightGBM > random 0.316,0.00098,0.00391,True
+(a) Friedman across models,UNSW-NB15,rbo,"DT, RF, XGBoost, LightGBM",1e-05,1e-05,True
+(a) model vs model,UNSW-NB15,rbo,DT vs RF (median diff 0.000),0.8457,0.8457,False
+(a) model vs model,UNSW-NB15,rbo,DT vs XGBoost (median diff -0.025),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,rbo,DT vs LightGBM (median diff 0.039),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,rbo,RF vs XGBoost (median diff -0.027),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,rbo,RF vs LightGBM (median diff 0.040),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,rbo,XGBoost vs LightGBM (median diff 0.079),0.00195,0.01172,True
+(a) model vs random,UNSW-NB15,rbo,DT > random 0.236,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,rbo,RF > random 0.236,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,rbo,XGBoost > random 0.236,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,rbo,LightGBM > random 0.236,0.00098,0.00391,True
+(a) Friedman across models,UNSW-NB15,kendall_tau,"DT, RF, XGBoost, LightGBM",0.0,0.0,True
+(a) model vs model,UNSW-NB15,kendall_tau,DT vs RF (median diff -0.033),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,kendall_tau,DT vs XGBoost (median diff -0.050),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,kendall_tau,DT vs LightGBM (median diff 0.035),0.00586,0.01172,True
+(a) model vs model,UNSW-NB15,kendall_tau,RF vs XGBoost (median diff -0.017),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,kendall_tau,RF vs LightGBM (median diff 0.082),0.00195,0.01172,True
+(a) model vs model,UNSW-NB15,kendall_tau,XGBoost vs LightGBM (median diff 0.105),0.00195,0.01172,True
+(a) model vs random,UNSW-NB15,kendall_tau,DT > random -0.002,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,kendall_tau,RF > random -0.002,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,kendall_tau,XGBoost > random -0.002,0.00098,0.00391,True
+(a) model vs random,UNSW-NB15,kendall_tau,LightGBM > random -0.002,0.00098,0.00391,True
+(a) Friedman across models,CICIDS2017,jaccard@5,"DT, RF, XGBoost, LightGBM",0.0,0.0,True
+(a) model vs model,CICIDS2017,jaccard@5,DT vs RF (median diff 0.402),0.00195,0.00977,True
+(a) model vs model,CICIDS2017,jaccard@5,DT vs XGBoost (median diff 0.111),0.00195,0.00977,True
+(a) model vs model,CICIDS2017,jaccard@5,DT vs LightGBM (median diff 0.000),,,False
+(a) model vs model,CICIDS2017,jaccard@5,RF vs XGBoost (median diff -0.270),0.00195,0.00977,True
+(a) model vs model,CICIDS2017,jaccard@5,RF vs LightGBM (median diff -0.402),0.00195,0.00977,True
+(a) model vs model,CICIDS2017,jaccard@5,XGBoost vs LightGBM (median diff -0.111),0.00195,0.00977,True
+(a) model vs random,CICIDS2017,jaccard@5,DT > random 0.054,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,jaccard@5,RF > random 0.054,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,jaccard@5,XGBoost > random 0.054,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,jaccard@5,LightGBM > random 0.054,0.00098,0.00391,True
+(a) Friedman across models,CICIDS2017,jaccard@10,"DT, RF, XGBoost, LightGBM",0.01184,0.01184,True
+(a) model vs model,CICIDS2017,jaccard@10,DT vs RF (median diff -0.057),0.03711,0.16602,False
+(a) model vs model,CICIDS2017,jaccard@10,DT vs XGBoost (median diff -0.056),0.01758,0.10547,False
+(a) model vs model,CICIDS2017,jaccard@10,DT vs LightGBM (median diff -0.045),0.0332,0.16602,False
+(a) model vs model,CICIDS2017,jaccard@10,RF vs XGBoost (median diff 0.040),0.97656,0.97656,False
+(a) model vs model,CICIDS2017,jaccard@10,RF vs LightGBM (median diff 0.040),0.27344,0.82031,False
+(a) model vs model,CICIDS2017,jaccard@10,XGBoost vs LightGBM (median diff 0.020),0.375,0.82031,False
+(a) model vs random,CICIDS2017,jaccard@10,DT > random 0.110,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,jaccard@10,RF > random 0.110,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,jaccard@10,XGBoost > random 0.110,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,jaccard@10,LightGBM > random 0.110,0.00098,0.00391,True
+(a) Friedman across models,CICIDS2017,jaccard@20,"DT, RF, XGBoost, LightGBM",0.05343,0.05343,False
+(a) model vs model,CICIDS2017,jaccard@20,DT vs RF (median diff -0.079),0.00977,0.04883,True
+(a) model vs model,CICIDS2017,jaccard@20,DT vs XGBoost (median diff -0.049),0.00391,0.02344,True
+(a) model vs model,CICIDS2017,jaccard@20,DT vs LightGBM (median diff -0.034),0.08398,0.25195,False
+(a) model vs model,CICIDS2017,jaccard@20,RF vs XGBoost (median diff 0.028),0.32227,0.55078,False
+(a) model vs model,CICIDS2017,jaccard@20,RF vs LightGBM (median diff 0.024),0.03906,0.15625,False
+(a) model vs model,CICIDS2017,jaccard@20,XGBoost vs LightGBM (median diff 0.007),0.27539,0.55078,False
+(a) model vs random,CICIDS2017,jaccard@20,DT > random 0.240,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,jaccard@20,RF > random 0.240,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,jaccard@20,XGBoost > random 0.240,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,jaccard@20,LightGBM > random 0.240,0.00098,0.00391,True
+(a) Friedman across models,CICIDS2017,rbo,"DT, RF, XGBoost, LightGBM",0.0,0.0,True
+(a) model vs model,CICIDS2017,rbo,DT vs RF (median diff 0.104),0.00195,0.01172,True
+(a) model vs model,CICIDS2017,rbo,DT vs XGBoost (median diff 0.023),0.00195,0.01172,True
+(a) model vs model,CICIDS2017,rbo,DT vs LightGBM (median diff 0.017),0.00195,0.01172,True
+(a) model vs model,CICIDS2017,rbo,RF vs XGBoost (median diff -0.078),0.00195,0.01172,True
+(a) model vs model,CICIDS2017,rbo,RF vs LightGBM (median diff -0.089),0.00195,0.01172,True
+(a) model vs model,CICIDS2017,rbo,XGBoost vs LightGBM (median diff -0.008),0.01367,0.01367,True
+(a) model vs random,CICIDS2017,rbo,DT > random 0.190,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,rbo,RF > random 0.190,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,rbo,XGBoost > random 0.190,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,rbo,LightGBM > random 0.190,0.00098,0.00391,True
+(a) Friedman across models,CICIDS2017,kendall_tau,"DT, RF, XGBoost, LightGBM",2e-05,2e-05,True
+(a) model vs model,CICIDS2017,kendall_tau,DT vs RF (median diff -0.108),0.00195,0.01172,True
+(a) model vs model,CICIDS2017,kendall_tau,DT vs XGBoost (median diff -0.103),0.00195,0.01172,True
+(a) model vs model,CICIDS2017,kendall_tau,DT vs LightGBM (median diff -0.083),0.00195,0.01172,True
+(a) model vs model,CICIDS2017,kendall_tau,RF vs XGBoost (median diff 0.013),0.03711,0.07422,False
+(a) model vs model,CICIDS2017,kendall_tau,RF vs LightGBM (median diff 0.024),0.00977,0.0293,True
+(a) model vs model,CICIDS2017,kendall_tau,XGBoost vs LightGBM (median diff 0.012),0.16016,0.16016,False
+(a) model vs random,CICIDS2017,kendall_tau,DT > random -0.001,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,kendall_tau,RF > random -0.001,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,kendall_tau,XGBoost > random -0.001,0.00098,0.00391,True
+(a) model vs random,CICIDS2017,kendall_tau,LightGBM > random -0.001,0.00098,0.00391,True
+(b) within-model vs cross-model,NSL-KDD,jaccard@5,within 0.818 vs cross 0.422,0.00195,0.00195,True
+(b) within-model vs cross-model,NSL-KDD,jaccard@10,within 0.870 vs cross 0.540,0.00195,0.00195,True
+(b) within-model vs cross-model,NSL-KDD,jaccard@20,within 0.894 vs cross 0.742,0.00195,0.00195,True
+(b) within-model vs cross-model,NSL-KDD,rbo,within 0.912 vs cross 0.733,0.00195,0.00195,True
+(b) within-model vs cross-model,NSL-KDD,kendall_tau,within 0.898 vs cross 0.689,0.00195,0.00195,True
+(b) within-model vs cross-model,UNSW-NB15,jaccard@5,within 0.730 vs cross 0.449,0.00195,0.00195,True
+(b) within-model vs cross-model,UNSW-NB15,jaccard@10,within 0.760 vs cross 0.509,0.00195,0.00195,True
+(b) within-model vs cross-model,UNSW-NB15,jaccard@20,within 0.797 vs cross 0.632,0.00195,0.00195,True
+(b) within-model vs cross-model,UNSW-NB15,rbo,within 0.895 vs cross 0.719,0.00195,0.00195,True
+(b) within-model vs cross-model,UNSW-NB15,kendall_tau,within 0.838 vs cross 0.614,0.00195,0.00195,True
+(b) within-model vs cross-model,CICIDS2017,jaccard@5,within 0.858 vs cross 0.483,0.00195,0.00195,True
+(b) within-model vs cross-model,CICIDS2017,jaccard@10,within 0.849 vs cross 0.420,0.00195,0.00195,True
+(b) within-model vs cross-model,CICIDS2017,jaccard@20,within 0.769 vs cross 0.469,0.00195,0.00195,True
+(b) within-model vs cross-model,CICIDS2017,rbo,within 0.904 vs cross 0.544,0.00195,0.00195,True
+(b) within-model vs cross-model,CICIDS2017,kendall_tau,within 0.752 vs cross 0.333,0.00195,0.00195,True
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,jaccard@5,DT: A-B 1.000 vs A-T 0.933,0.5,0.5,False
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,jaccard@10,DT: A-B 0.927 vs A-T 0.861,0.3125,0.3125,False
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,jaccard@20,DT: A-B 0.990 vs A-T 0.934,0.10938,0.125,False
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,rbo,DT: A-B 0.979 vs A-T 0.944,0.00391,0.00781,True
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,kendall_tau,DT: A-B 0.981 vs A-T 0.934,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,jaccard@5,RF: A-B 1.000 vs A-T 0.776,0.03125,0.125,False
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,jaccard@10,RF: A-B 0.982 vs A-T 0.909,0.125,0.25,False
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,jaccard@20,RF: A-B 0.971 vs A-T 0.879,0.00781,0.03125,True
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,rbo,RF: A-B 0.991 vs A-T 0.933,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,kendall_tau,RF: A-B 0.987 vs A-T 0.929,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,jaccard@5,XGBoost: A-B 1.000 vs A-T 0.800,0.03125,0.125,False
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,jaccard@10,XGBoost: A-B 0.964 vs A-T 0.836,0.01562,0.0625,False
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,jaccard@20,XGBoost: A-B 1.000 vs A-T 0.944,0.0625,0.125,False
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,rbo,XGBoost: A-B 0.995 vs A-T 0.920,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,kendall_tau,XGBoost: A-B 0.993 vs A-T 0.914,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,jaccard@5,LightGBM: A-B 1.000 vs A-T 0.900,0.25,0.5,False
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,jaccard@10,LightGBM: A-B 0.945 vs A-T 0.806,0.01562,0.0625,False
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,jaccard@20,LightGBM: A-B 0.981 vs A-T 0.888,0.00781,0.03125,True
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,rbo,LightGBM: A-B 0.992 vs A-T 0.919,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),NSL-KDD,kendall_tau,LightGBM: A-B 0.985 vs A-T 0.919,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,jaccard@5,DT: A-B 0.967 vs A-T 0.733,0.01562,0.0625,False
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,jaccard@10,DT: A-B 0.945 vs A-T 0.821,0.01562,0.0625,False
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,jaccard@20,DT: A-B 0.952 vs A-T 0.899,0.10938,0.25,False
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,rbo,DT: A-B 0.975 vs A-T 0.934,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,kendall_tau,DT: A-B 0.966 vs A-T 0.932,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,jaccard@5,RF: A-B 0.933 vs A-T 0.800,0.21875,0.65625,False
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,jaccard@10,RF: A-B 0.982 vs A-T 0.945,0.625,1.0,False
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,jaccard@20,RF: A-B 0.981 vs A-T 0.933,0.0625,0.25,False
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,rbo,RF: A-B 0.990 vs A-T 0.959,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,kendall_tau,RF: A-B 0.985 vs A-T 0.956,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,jaccard@5,XGBoost: A-B 1.000 vs A-T 0.900,0.25,0.65625,False
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,jaccard@10,XGBoost: A-B 0.927 vs A-T 0.964,0.625,1.0,False
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,jaccard@20,XGBoost: A-B 0.981 vs A-T 0.926,0.0625,0.25,False
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,rbo,XGBoost: A-B 0.984 vs A-T 0.962,0.00977,0.00977,True
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,kendall_tau,XGBoost: A-B 0.980 vs A-T 0.950,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,jaccard@5,LightGBM: A-B 0.967 vs A-T 0.900,0.5,0.65625,False
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,jaccard@10,LightGBM: A-B 0.964 vs A-T 0.879,0.25,0.75,False
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,jaccard@20,LightGBM: A-B 0.981 vs A-T 0.935,0.1875,0.25,False
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,rbo,LightGBM: A-B 0.983 vs A-T 0.962,0.00195,0.00781,True
+(c) held-out (A-B) vs official test (A-T),UNSW-NB15,kendall_tau,LightGBM: A-B 0.980 vs A-T 0.952,0.00195,0.00781,True
+(a) Friedman across models,NSL-KDD,local_jaccard@5,"DT, RF, XGBoost, LightGBM",2e-05,2e-05,True
+(a) Friedman across models,UNSW-NB15,local_jaccard@5,"DT, RF, XGBoost, LightGBM",0.0,0.0,True
+(a) Friedman across models,CICIDS2017,local_jaccard@5,"DT, RF, XGBoost, LightGBM",0.0,0.0,True

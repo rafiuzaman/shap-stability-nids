@@ -1,0 +1,141 @@
+== PI: within-detector (across seeds) vs between families (same seed), mean; gap CI from bootstrap over seeds
+NSL-KDD | J5: within 0.699 between 0.381 gap +0.318 [+0.295,+0.340] | RBO: within 0.873 between 0.688 gap +0.186 [+0.177,+0.195] | tau: within 0.819 between 0.582 gap +0.237 [+0.222,+0.253]
+UNSW-NB15 | J5: within 0.613 between 0.361 gap +0.252 [+0.201,+0.304] | RBO: within 0.833 between 0.674 gap +0.160 [+0.143,+0.179] | tau: within 0.775 between 0.558 gap +0.216 [+0.204,+0.228]
+CICIDS2017 | J5: within 0.829 between 0.417 gap +0.412 [+0.386,+0.442] | RBO: within 0.840 between 0.517 gap +0.324 [+0.314,+0.333] | tau: within 0.712 between 0.365 gap +0.347 [+0.334,+0.360]
+
+PI within by model:
+                     J5    RBO    tau
+dataset    model                     
+CICIDS2017 DT     0.874  0.860  0.660
+           LGBM   0.874  0.899  0.647
+           RF     0.569  0.731  0.843
+           XGB    1.000  0.872  0.696
+NSL-KDD    DT     0.562  0.819  0.785
+           LGBM   0.741  0.874  0.733
+           RF     0.775  0.924  0.926
+           XGB    0.719  0.877  0.830
+UNSW-NB15  DT     0.611  0.815  0.686
+           LGBM   0.503  0.770  0.744
+           RF     0.613  0.884  0.873
+           XGB    0.725  0.864  0.796
+
+PI between by pair:
+                                J5    RBO    tau
+dataset    pair                                 
+CICIDS2017 DT-LightGBM       0.393  0.473  0.305
+           DT-RF             0.339  0.525  0.320
+           DT-XGBoost        0.393  0.473  0.363
+           RF-LightGBM       0.222  0.374  0.271
+           RF-XGBoost        0.222  0.408  0.292
+           XGBoost-LightGBM  0.933  0.848  0.636
+NSL-KDD    DT-LightGBM       0.290  0.644  0.554
+           DT-RF             0.435  0.748  0.639
+           DT-XGBoost        0.321  0.686  0.600
+           RF-LightGBM       0.236  0.584  0.454
+           RF-XGBoost        0.240  0.607  0.498
+           XGBoost-LightGBM  0.767  0.856  0.747
+UNSW-NB15  DT-LightGBM       0.312  0.679  0.606
+           DT-RF             0.343  0.670  0.480
+           DT-XGBoost        0.381  0.705  0.613
+           RF-LightGBM       0.276  0.600  0.460
+           RF-XGBoost        0.258  0.602  0.458
+           XGBoost-LightGBM  0.598  0.785  0.734
+
+Same model, PI vs path SHAP:
+                     J5    RBO    tau
+dataset    model                     
+CICIDS2017 DT     0.667  0.800  0.783
+           LGBM   0.268  0.589  0.486
+           RF     0.686  0.749  0.736
+           XGB    0.304  0.735  0.666
+NSL-KDD    DT     0.652  0.827  0.836
+           LGBM   0.240  0.610  0.498
+           RF     0.629  0.854  0.848
+           XGB    0.375  0.736  0.647
+UNSW-NB15  DT     0.571  0.769  0.729
+           LGBM   0.440  0.741  0.683
+           RF     0.500  0.783  0.777
+           XGB    0.435  0.772  0.689
+
+== HP: agreement by kind of comparison (mean)
+                                                          J5    RBO    tau
+dataset    kind                                                           
+CICIDS2017 across seeds (same family, same setting)    0.852  0.897  0.764
+           across settings (same family, same seed)    0.748  0.849  0.719
+           between families (any settings, same seed)  0.441  0.532  0.324
+NSL-KDD    across seeds (same family, same setting)    0.836  0.913  0.899
+           across settings (same family, same seed)    0.825  0.927  0.895
+           between families (any settings, same seed)  0.419  0.731  0.668
+UNSW-NB15  across seeds (same family, same setting)    0.730  0.898  0.833
+           across settings (same family, same seed)    0.719  0.902  0.814
+           between families (any settings, same seed)  0.431  0.711  0.582
+
+HP across settings by family:
+                     J5    RBO    tau
+dataset    model                     
+CICIDS2017 DT     0.778  0.891  0.620
+           LGBM   0.778  0.842  0.714
+           RF     0.737  0.895  0.877
+           XGB    0.698  0.766  0.665
+NSL-KDD    DT     1.000  0.953  0.864
+           LGBM   0.717  0.891  0.886
+           RF     0.851  0.961  0.961
+           XGB    0.733  0.903  0.870
+UNSW-NB15  DT     0.756  0.911  0.778
+           LGBM   0.609  0.851  0.786
+           RF     0.806  0.944  0.904
+           XGB    0.703  0.901  0.790
+
+HP held-out performance of the extra settings:
+                          acc_ho   f1_ho
+dataset    model setting                
+CICIDS2017 DT    d8       0.9951  0.9856
+                 dNone    0.9979  0.9938
+           LGBM  l127     0.9989  0.9969
+                 l15      0.9991  0.9973
+           RF    d8       0.9953  0.9860
+                 dNone    0.9985  0.9957
+           XGB   d10      0.9992  0.9976
+                 d3       0.9989  0.9968
+NSL-KDD    DT    d8       0.9958  0.9954
+                 dNone    0.9979  0.9977
+           LGBM  l127     0.9993  0.9993
+                 l15      0.9993  0.9992
+           RF    d8       0.9950  0.9946
+                 dNone    0.9987  0.9986
+           XGB   d10      0.9992  0.9992
+                 d3       0.9984  0.9983
+UNSW-NB15  DT    d8       0.9012  0.9048
+                 dNone    0.9023  0.8983
+           LGBM  l127     0.9314  0.9307
+                 l15      0.9295  0.9287
+           RF    d8       0.9075  0.9118
+                 dNone    0.9280  0.9277
+           XGB   d10      0.9311  0.9304
+                 d3       0.9244  0.9239
+
+== SEED blocks (z5 and mean pairwise top-5 Jaccard within each block of 10 seeds)
+   dataset     model  n_seeds  z5_42-51  J5_42-51  z5_52-61  J5_52-61  z5_62-71  J5_62-71
+   NSL-KDD        DT       30     5.384     1.000     4.169     1.000     6.011     0.933
+   NSL-KDD        RF       30     0.179     0.620     0.191     0.597     0.176     0.599
+   NSL-KDD       XGB       30     0.709     0.822     1.185     0.881     1.120     0.933
+   NSL-KDD      LGBM       30     0.720     0.830     0.489     0.793     0.265     0.844
+   NSL-KDD Consensus       30     1.179     0.817     1.479     0.933     2.033     1.000
+ UNSW-NB15        DT       30     0.042     0.691     0.234     0.713     0.751     0.729
+ UNSW-NB15        RF       30     0.774     0.793     0.164     0.756     0.830     0.800
+ UNSW-NB15       XGB       30     0.023     0.785     0.321     0.733     0.030     0.756
+ UNSW-NB15      LGBM       30     0.054     0.652     0.151     0.575     0.267     0.705
+ UNSW-NB15 Consensus       30     2.655     0.874     0.882     0.886     2.082     1.000
+CICIDS2017        DT       30     4.357     1.000     3.493     1.000     2.904     1.000
+CICIDS2017        RF       30     0.077     0.586     0.286     0.723     0.316     0.669
+CICIDS2017       XGB       30     0.192     0.844     0.539     0.844     0.136     0.822
+CICIDS2017      LGBM       30     1.994     1.000     1.614     0.933     1.625     0.933
+CICIDS2017 Consensus       30     2.063     1.000     1.485     0.933     1.765     0.933
+z5_42-51 -> J5_52-61: Spearman rho = 0.830, p = 0.0008 (n = 12)
+z5_42-51 -> J5_62-71: Spearman rho = 0.775, p = 0.0031 (n = 12)
+z5_52-61 -> J5_62-71: Spearman rho = 0.852, p = 0.0004 (n = 12)
+z5_42-51 -> J5_42-51: Spearman rho = 0.796, p = 0.0020 (n = 12)
+cases classified the same way (z5 < 1) in all three blocks: 0.92
+threshold 0.75: z5(42-51) < c -> mean J5 in new blocks 0.745 (n=8); >= c -> 0.919 (n=4)
+threshold 1.0: z5(42-51) < c -> mean J5 in new blocks 0.748 (n=9); >= c -> 0.967 (n=3)
+threshold 1.25: z5(42-51) < c -> mean J5 in new blocks 0.748 (n=9); >= c -> 0.967 (n=3)

@@ -1,0 +1,20 @@
+in-sample (10 seeds): Spearman rho = 0.796, p = 0.0020 (n = 12)
+z5 from 42-46 -> J5 among 47-51: Spearman rho = 0.844, p = 0.0006 (n = 12)
+z5 from 47-51 -> J5 among 42-46: Spearman rho = 0.571, p = 0.0527 (n = 12)
+cases classified the same way (z5 < 1) by the two halves: 0.75
+threshold sweep (z5 from 42-46; J5 among 47-51): c, n below, mean J5 below, n above, mean J5 above
+  0.25   5  0.683    7  0.876
+  0.50   5  0.683    7  0.876
+  0.75   7  0.716    5  0.907
+  1.00   7  0.716    5  0.907
+  1.25   8  0.718    4  0.950
+  1.50   9  0.728    3  1.000
+  2.00  10  0.755    2  1.000
+threshold sweep (in-sample, 10 seeds):
+  0.25   6  0.696    6  0.907
+  0.50   6  0.696    6  0.907
+  0.75   8  0.729    4  0.948
+  1.00   9  0.736    3  1.000
+  1.25   9  0.736    3  1.000
+  1.50   9  0.736    3  1.000
+  2.00  10  0.762    2  1.000

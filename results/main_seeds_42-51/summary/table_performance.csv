@@ -1,0 +1,21 @@
+dataset,model,eval_set,accuracy,f1_attack,f1_macro
+NSL-KDD,DT,held-out,0.998 ± 0.000,0.998 ± 0.000,0.998 ± 0.000
+NSL-KDD,DT,official test,0.792 ± 0.009,0.783 ± 0.011,0.792 ± 0.009
+NSL-KDD,RF,held-out,0.998 ± 0.000,0.998 ± 0.000,0.998 ± 0.000
+NSL-KDD,RF,official test,0.770 ± 0.004,0.754 ± 0.006,0.769 ± 0.004
+NSL-KDD,XGBoost,held-out,0.999 ± 0.000,0.999 ± 0.000,0.999 ± 0.000
+NSL-KDD,XGBoost,official test,0.797 ± 0.006,0.789 ± 0.008,0.797 ± 0.006
+NSL-KDD,LightGBM,held-out,0.999 ± 0.000,0.999 ± 0.000,0.999 ± 0.000
+NSL-KDD,LightGBM,official test,0.792 ± 0.004,0.782 ± 0.006,0.791 ± 0.004
+UNSW-NB15,DT,held-out,0.909 ± 0.002,0.905 ± 0.003,0.908 ± 0.002
+UNSW-NB15,DT,official test,0.826 ± 0.005,0.794 ± 0.005,0.821 ± 0.005
+UNSW-NB15,RF,held-out,0.924 ± 0.001,0.925 ± 0.001,0.924 ± 0.001
+UNSW-NB15,RF,official test,0.819 ± 0.001,0.798 ± 0.001,0.817 ± 0.001
+UNSW-NB15,XGBoost,held-out,0.931 ± 0.001,0.930 ± 0.001,0.931 ± 0.001
+UNSW-NB15,XGBoost,official test,0.830 ± 0.001,0.806 ± 0.001,0.827 ± 0.001
+UNSW-NB15,LightGBM,held-out,0.931 ± 0.000,0.930 ± 0.000,0.931 ± 0.000
+UNSW-NB15,LightGBM,official test,0.831 ± 0.001,0.807 ± 0.001,0.828 ± 0.001
+CICIDS2017,DT,held-out,0.998 ± 0.000,0.995 ± 0.000,0.997 ± 0.000
+CICIDS2017,RF,held-out,0.998 ± 0.000,0.994 ± 0.000,0.997 ± 0.000
+CICIDS2017,XGBoost,held-out,0.999 ± 0.000,0.998 ± 0.000,0.999 ± 0.000
+CICIDS2017,LightGBM,held-out,0.999 ± 0.000,0.997 ± 0.000,0.998 ± 0.000

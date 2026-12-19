@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "SHAP stability of network intrusion detectors: code and per-seed results"
+type: software
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
+authors:
+  - family-names: Zaman
+    given-names: Rafi U
+    affiliation: "Muffakham Jah College of Engineering and Technology, Hyderabad, India"
+  - family-names: Patil
+    given-names: Gouri R.
+    affiliation: "Muffakham Jah College of Engineering and Technology, Hyderabad, India"
+  - family-names: Raheem
+    given-names: Mohammed Abdul
+    affiliation: "Muffakham Jah College of Engineering and Technology, Hyderabad, India"
+  - family-names: Khan
+    given-names: Mohammed Saleem
+    affiliation: "Muffakham Jah College of Engineering and Technology, Hyderabad, India"
+  - family-names: Suhasini
+    given-names: Gadala
+    affiliation: "Muffakham Jah College of Engineering and Technology, Hyderabad, India"
+  - family-names: Begum
+    given-names: Sayyada Hajera
+    affiliation: "Muffakham Jah College of Engineering and Technology, Hyderabad, India"
+  - family-names: Khan
+    given-names: Khaleel Ur Rahman
+    affiliation: "ACE Engineering College, Hyderabad, India"
+keywords:
+  - intrusion detection
+  - explainable AI
+  - SHAP
+  - explanation stability
