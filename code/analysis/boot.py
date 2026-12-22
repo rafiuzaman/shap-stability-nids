@@ -1,6 +1,7 @@
 """Seed-level bootstrap (5,000 resamples) for within-detector agreement (a) and within vs cross-family (b)."""
 import numpy as np, pandas as pd, itertools
-S = "/mnt/user-data/uploads/Papers/vmshare/results/p12/results_v2.0/summary/"
+import os; ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # repository root
+S = os.path.join(ROOT, "results", "main_seeds_42-51", "summary", "")
 W = pd.read_csv(S + "within_model_pairs.csv"); C = pd.read_csv(S + "cross_model_pairs.csv")
 MET = ["jaccard@5", "jaccard@10", "jaccard@20", "rbo", "kendall_tau"]
 SEEDS = np.arange(42, 52); B = 5000; rng = np.random.RandomState(2026)
@@ -37,7 +38,7 @@ for ds in DS:
         rows.append(dict(kind="within-cross", dataset=ds, a="within", b="cross", metric=met, est=wmean - cp,
                          lo=np.percentile(d, 2.5), hi=np.percentile(d, 97.5), w=wmean, c=cp))
 R = pd.DataFrame(rows); R["clear"] = (R.lo > 0) | (R.hi < 0)
-R.to_csv("bootstrap.csv", index=False)
+R.to_csv(os.path.join(ROOT, "results", "tables", "bootstrap.csv"), index=False)
 pd.set_option("display.width", 220); pd.set_option("display.max_rows", 500)
 print(R[R.kind == "within-cross"].round(3).to_string(index=False))
 print(R[(R.kind == "diff") & R.clear].round(3).to_string(index=False))

@@ -1,0 +1,4 @@
+dataset,partition,rows,in_training_features,pct_features,in_training_features_and_label,pct_features_and_label,of_which_normal,of_which_attack,in_held_out_features
+UNSW-NB15,held-out,20254,70,0.346,0,0.0,43,27,0
+UNSW-NB15,test,53952,1065,1.974,905,1.677,447,618,269
+UNSW-NB15,sample T,2000,39,1.95,37,1.85,12,27,8

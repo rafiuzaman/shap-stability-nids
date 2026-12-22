@@ -1,0 +1,12 @@
+dataset,item,rows,features,attack_share,sha256
+CICIDS2017-days,training partition,240000,68,0.134283,53eaa80f5d37834f5dbef9d6cb3b6e215eb8fadaaf4d6d17d8c2f831ca956256
+CICIDS2017-days,held-out partition,60000,68,0.134283,d46eb4243e5f470e7caca08132f1c37807350c19ed55ff2bbf97e006fb6b1c6b
+CICIDS2017-days,test partition,1017874,68,0.218922,cb6f9325549f789c3190d3715c08bf19fb3e4667b1cf9b98ad7712a195058c98
+CICIDS2017-days,source file Monday-WorkingHours.pcap_ISCX.csv,,,,852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34
+CICIDS2017-days,source file Tuesday-WorkingHours.pcap_ISCX.csv,,,,52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851
+CICIDS2017-days,source file Wednesday-workingHours.pcap_ISCX.csv,,,,893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a
+CICIDS2017-days,source file Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,,,,6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5
+CICIDS2017-days,source file Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,,,,d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d
+CICIDS2017-days,source file Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,,,,6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee
+CICIDS2017-days,source file Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,,,,ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b
+CICIDS2017-days,source file Friday-WorkingHours-Morning.pcap_ISCX.csv,,,,53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000

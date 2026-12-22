@@ -3,8 +3,10 @@ import numpy as np, pandas as pd, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
-S = "/mnt/user-data/uploads/Papers/vmshare/results/p12/results_v2.0/summary/"
-OUT = "/home/claude/p12/v3/"
+import os; ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # repository root
+S = os.path.join(ROOT, "results", "main_seeds_42-51", "summary", "")
+OUT = os.path.join(ROOT, "results", "tables", "")          # aggregated tables read below
+FIG = os.path.join(ROOT, "figures", ""); os.makedirs(FIG, exist_ok=True)
 DS = ["NSL-KDD", "UNSW-NB15", "CICIDS2017"]; MOD = ["DT", "RF", "XGB", "LGBM"]
 LAB = {"DT": "DT", "RF": "RF", "XGB": "XGBoost", "LGBM": "LightGBM", "Consensus": "Consensus"}
 COL = {"DT": "#2a78d6", "RF": "#eb6834", "XGB": "#1baf7a", "LGBM": "#eda100", "Consensus": "#222222"}
@@ -42,7 +44,7 @@ box(80, 7, 20, 12, "(c) Distribution:\nA–T vs control A–B\n(same model)", fc
 arr(75, 19.5, 80, 43); arr(75, 19.5, 80, 28); arr(75, 19.5, 80, 13)
 box(27, 1, 50, 9, "(d) Seed averaging (m = 1, 2, 3, 5 seeds), top-k boundary gap\nand cross-family consensus ranking", fc="#eef6ef")
 arr(65.5, 15, 60, 11)
-fig.savefig(OUT + "fig1_design.png", dpi=600, bbox_inches="tight"); plt.close(fig)
+fig.savefig(FIG + "fig1_design.png", dpi=600, bbox_inches="tight"); plt.close(fig)
 
 # ---------- Figure 2: within-detector agreement with bootstrap CI and random baseline
 fig, axes = plt.subplots(1, 2, figsize=(6.3, 2.6))
@@ -57,7 +59,7 @@ for ax, met, lab in ((axes[0], "jaccard@5", "Top-5 Jaccard"), (axes[1], "rbo", "
     ax.set_xticks(x); ax.set_xticklabels(DS, fontsize=7); ax.set_ylim(0, 1.05); ax.set_ylabel(lab); style(ax)
 h, l = axes[0].get_legend_handles_labels()
 fig.tight_layout(rect=(0, 0, 1, 0.9)); fig.legend(h, l, ncol=4, fontsize=7, frameon=False, loc="upper center")
-fig.savefig(OUT + "fig2_within.png", dpi=600, bbox_inches="tight"); plt.close(fig)
+fig.savefig(FIG + "fig2_within.png", dpi=600, bbox_inches="tight"); plt.close(fig)
 
 # ---------- Figure 3: RBO matrices
 W = pd.read_csv(S + "table_within_model_stability.csv"); C = pd.read_csv(S + "table_cross_model_agreement.csv")
@@ -77,7 +79,7 @@ for ax, ds in zip(axes, DS):
     ax.set_xticks(range(4)); ax.set_yticks(range(4)); ax.set_xticklabels(["DT", "RF", "XGB", "LGBM"], fontsize=7)
     ax.set_yticklabels(["DT", "RF", "XGB", "LGBM"] if ds == DS[0] else [], fontsize=7); ax.set_title(ds, fontsize=8.5)
 fig.colorbar(im, ax=axes, fraction=0.025, pad=0.02).ax.tick_params(labelsize=7)
-fig.savefig(OUT + "fig3_matrix.png", dpi=600, bbox_inches="tight"); plt.close(fig)
+fig.savefig(FIG + "fig3_matrix.png", dpi=600, bbox_inches="tight"); plt.close(fig)
 
 # ---------- Figure 4: shift A-B vs A-T, RBO
 SP = pd.read_csv(S + "shift_pairs.csv"); SP["model"] = SP.model.replace(rn)
@@ -93,7 +95,7 @@ axes[0].set_ylabel("RBO"); axes[0].set_ylim(0.88, 1.008)
 from matplotlib.lines import Line2D
 axes[1].legend([Line2D([], [], marker="o", ls="", color="#555"), Line2D([], [], marker="s", ls="", color="#555", mfc="white")],
                ["A vs B (two held-out samples)", "A vs T (held-out vs official test)"], fontsize=7, frameon=False, loc="lower right")
-fig.tight_layout(); fig.savefig(OUT + "fig4_shift.png", dpi=600, bbox_inches="tight"); plt.close(fig)
+fig.tight_layout(); fig.savefig(FIG + "fig4_shift.png", dpi=600, bbox_inches="tight"); plt.close(fig)
 
 # ---------- Figure 5: seed averaging and consensus (top-5 Jaccard vs m), and boundary z vs single-seed J5
 A = pd.concat([pd.read_csv(OUT + "agg_within.csv"), pd.read_csv(OUT + "agg_consensus.csv")])
@@ -116,5 +118,5 @@ ax.set_xscale("symlog", linthresh=0.1); ax.set_xticks([0, 0.1, 1, 5]); ax.set_xt
 ax.set_xlabel("Boundary gap z (5th vs 6th)"); ax.set_ylabel("Top-5 Jaccard (m = 1)"); ax.set_ylim(0.5, 1.03); style(ax, "both")
 h, l = axes[0].get_legend_handles_labels()
 fig.legend(h, l, ncol=5, fontsize=7, frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.07))
-fig.tight_layout(); fig.savefig(OUT + "fig5_consensus.png", dpi=600, bbox_inches="tight"); plt.close(fig)
+fig.tight_layout(); fig.savefig(FIG + "fig5_consensus.png", dpi=600, bbox_inches="tight"); plt.close(fig)
 print("ok")

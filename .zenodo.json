@@ -1,0 +1,17 @@
+{
+  "title": "SHAP stability of network intrusion detectors: code and per-seed results",
+  "description": "<p>Code and per-seed results of the study <em>SHAP Explanations of Network Intrusion Detectors Change with Retraining, Model Choice and Traffic Shift: Diagnosis and a Consensus Remedy</em> (Jordanian Journal of Computers and Information Technology, manuscript JJCIT-2026-11-989).</p><p>Four tree-based detectors (decision tree, random forest, XGBoost, LightGBM) are trained on NSL-KDD, UNSW-NB15 and CICIDS2017 with ten retraining seeds (42-51) and explained with exact TreeSHAP. The deposit measures how much the explanations change with retraining, with the model family and with the traffic, and tests a consensus ranking over families and seeds.</p><p>It contains the scripts of the main experiment and of every additional analysis; for seeds 42-51 the detection performance, the timing, the global SHAP importance and the per-record SHAP values of every detector on every dataset; the unchanged experiment with seeds 52-71; the arrays and results of interventional TreeSHAP, permutation importance, further hyperparameter settings and the time-based split of CICIDS2017; the audit of the overlap between the training and the test partitions with the re-run on overlap-free test data; and SHA-256 checksums of all data partitions. The three datasets are not redistributed; the README names their sources.</p><p>Code and results are released under the MIT License.</p>",
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": ["network intrusion detection", "explainable artificial intelligence", "SHAP", "TreeSHAP", "explanation stability", "distribution shift", "tree ensembles", "reproducibility", "NSL-KDD", "UNSW-NB15", "CICIDS2017"],
+  "creators": [
+    {"name": "Zaman, Rafi U", "affiliation": "Muffakham Jah College of Engineering and Technology, Hyderabad, India"},
+    {"name": "Patil, Gouri R.", "affiliation": "Muffakham Jah College of Engineering and Technology, Hyderabad, India"},
+    {"name": "Raheem, Mohammed Abdul", "affiliation": "Muffakham Jah College of Engineering and Technology, Hyderabad, India"},
+    {"name": "Khan, Mohammed Saleem", "affiliation": "Muffakham Jah College of Engineering and Technology, Hyderabad, India"},
+    {"name": "Suhasini, Gadala", "affiliation": "Muffakham Jah College of Engineering and Technology, Hyderabad, India"},
+    {"name": "Begum, Sayyada Hajera", "affiliation": "Muffakham Jah College of Engineering and Technology, Hyderabad, India"},
+    {"name": "Khan, Khaleel Ur Rahman", "affiliation": "ACE Engineering College, Hyderabad, India"}
+  ]
+}

@@ -1,0 +1,4 @@
+dataset,partition,rows,in_training_features,pct_features,in_training_features_and_label,pct_features_and_label,of_which_normal,of_which_attack,in_held_out_features
+NSL-KDD,held-out,25193,3,0.012,0,0.0,0,3,0
+NSL-KDD,test,22541,520,2.307,485,2.152,82,438,145
+NSL-KDD,sample T,2000,61,3.05,58,2.9,11,50,12

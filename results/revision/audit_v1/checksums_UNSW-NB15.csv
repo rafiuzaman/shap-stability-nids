@@ -1,0 +1,6 @@
+dataset,item,rows,features,attack_share,sha256
+UNSW-NB15,training partition,81015,42,0.487601,2ad297031cb01491c1f727b477f29730131362b5966ed88cb4fcfedc2e900b79
+UNSW-NB15,held-out partition,20254,42,0.487607,a90c1f371ff64fb1d2fb2982e73763cb727b4ca14b53d29f7c5d42fce5a4a392
+UNSW-NB15,test partition,53952,42,0.365992,96cb0129066d961dcb4e425d50a4563a8fc19d647e0cda641cb5fc373047acfd
+UNSW-NB15,source file UNSW_NB15_training-set.csv,,,,bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa
+UNSW-NB15,source file UNSW_NB15_testing-set.csv,,,,734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559

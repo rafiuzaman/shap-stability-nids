@@ -4,7 +4,8 @@ that of a DISJOINT set of m seeds (all such pairs for m <= 5). Sample A. Also cr
 m=5 averaged rankings, and of a cross-family consensus (mean of per-model normalised importances)."""
 import itertools, zlib, numpy as np, pandas as pd
 from scipy.stats import kendalltau
-R = "/mnt/user-data/uploads/Papers/vmshare/results/p12/results_v2.0/"
+import os; ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # repository root
+R = os.path.join(ROOT, "results", "main_seeds_42-51", ""); TAB = os.path.join(ROOT, "results", "tables", "")
 G = pd.concat([pd.read_csv(R + "seed_%d/global_importance.csv" % s) for s in range(42, 52)])
 G = G[G['sample'] == 'A']
 def rng(*p): return np.random.RandomState(zlib.crc32("|".join(map(str, p)).encode()) % 2**31)
@@ -42,7 +43,7 @@ for (ds, mo), g in G.groupby(['dataset', 'model']):
 T = pd.DataFrame(rows)
 pd.set_option('display.width', 200)
 print(T.round(3).to_string(index=False))
-T.to_csv('agg_within.csv', index=False)
+T.to_csv(TAB + 'agg_within.csv', index=False)
 # cross-family: single seed vs 5-seed averages (two halves)
 cr = []
 for ds in ['NSL-KDD', 'UNSW-NB15', 'CICIDS2017']:
@@ -52,7 +53,7 @@ for ds in ['NSL-KDD', 'UNSW-NB15', 'CICIDS2017']:
         halves = [list(range(42, 47)), list(range(47, 52))]
         avg = pd.DataFrame([metr(Pa.loc[h].mean().values, Pb.loc[h].mean().values, (ds, a, b, i)) for i, h in enumerate(halves)]).mean()
         cr.append(dict(dataset=ds, pair=a + '-' + b, J5_single=single.J5, J5_avg5=avg.J5, RBO_single=single.RBO, RBO_avg5=avg.RBO))
-C = pd.DataFrame(cr); print(C.round(3).to_string(index=False)); C.to_csv('agg_cross.csv', index=False)
+C = pd.DataFrame(cr); print(C.round(3).to_string(index=False)); C.to_csv(TAB + 'agg_cross.csv', index=False)
 print(C.groupby('dataset')[['J5_single', 'J5_avg5', 'RBO_single', 'RBO_avg5']].mean().round(3))
 # consensus across families: normalise each model's importance to sum 1, average over the 4 models and m seeds;
 # compare consensus from seeds 42-46 vs 47-51, and single-seed consensus between seed pairs

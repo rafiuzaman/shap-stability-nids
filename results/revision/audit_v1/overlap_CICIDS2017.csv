@@ -1,0 +1,2 @@
+dataset,partition,rows,in_training_features,pct_features,in_training_features_and_label,pct_features_and_label,of_which_normal,of_which_attack,in_held_out_features
+CICIDS2017,held-out,60000,6,0.01,0,0.0,2,4,0

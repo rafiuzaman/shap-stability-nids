@@ -1,0 +1,6 @@
+dataset,item,rows,features,attack_share,sha256
+NSL-KDD,training partition,100771,40,0.465382,46074118263eb0bb1b0d0eaef266b740b3e402d58101a0f334a7a355f2d552ed
+NSL-KDD,held-out partition,25193,40,0.465367,8c34b473ec8c58145c7af6c2c220e34e07831dcd37c0a8e5f6b3d78b0a1343c9
+NSL-KDD,test partition,22541,40,0.569185,a5b7547804a49dfd4eba64c55215b8535cf8308ed31b65a0343bec1a63f26300
+NSL-KDD,source file KDDTrain+.txt,,,,1b86d2f957b33082081bba410fe129b475efebcc13c9014c3f447c8271aadf95
+NSL-KDD,source file KDDTest+.txt,,,,fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84

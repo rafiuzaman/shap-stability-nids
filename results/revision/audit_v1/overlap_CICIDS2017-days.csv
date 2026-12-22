@@ -1,0 +1,4 @@
+dataset,partition,rows,in_training_features,pct_features,in_training_features_and_label,pct_features_and_label,of_which_normal,of_which_attack,in_held_out_features
+CICIDS2017-days,held-out,60000,2,0.003,0,0.0,1,1,0
+CICIDS2017-days,test,1017874,4832,0.475,4822,0.474,4832,0,1204
+CICIDS2017-days,sample T,2000,11,0.55,11,0.55,11,0,3

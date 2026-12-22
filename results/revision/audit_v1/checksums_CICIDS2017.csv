@@ -1,0 +1,4 @@
+dataset,item,rows,features,attack_share,sha256
+CICIDS2017,training partition,240000,52,0.170425,58769ff0a8744a56adc2dce7a8fb4a5ab0e52f5cc83493318d8eb27fec84a0f2
+CICIDS2017,held-out partition,60000,52,0.170417,8ed3f2d4ef73707482dcd9a5a95fc7ce778a57ef4559d7266edfa6772bed7655
+CICIDS2017,source file cicids2017_cleaned.csv,,,,0ce5a39edffcde3fce59d0dc4aabc9b1f6acab2c626fd7163be9c694f224c292
