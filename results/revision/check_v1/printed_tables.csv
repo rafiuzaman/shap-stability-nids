@@ -1,0 +1,679 @@
+table,dataset,row,column,printed
+4,NSL-KDD,DT,held-out mean,0.998
+4,NSL-KDD,DT,held-out sd,0.000
+4,NSL-KDD,DT,test mean,0.783
+4,NSL-KDD,DT,test sd,0.011
+4,UNSW-NB15,DT,held-out mean,0.905
+4,UNSW-NB15,DT,held-out sd,0.003
+4,UNSW-NB15,DT,test mean,0.794
+4,UNSW-NB15,DT,test sd,0.005
+4,CICIDS2017,DT,held-out mean,0.995
+4,CICIDS2017,DT,held-out sd,0.000
+4,NSL-KDD,RF,held-out mean,0.998
+4,NSL-KDD,RF,held-out sd,0.000
+4,NSL-KDD,RF,test mean,0.754
+4,NSL-KDD,RF,test sd,0.006
+4,UNSW-NB15,RF,held-out mean,0.925
+4,UNSW-NB15,RF,held-out sd,0.001
+4,UNSW-NB15,RF,test mean,0.798
+4,UNSW-NB15,RF,test sd,0.001
+4,CICIDS2017,RF,held-out mean,0.994
+4,CICIDS2017,RF,held-out sd,0.000
+4,NSL-KDD,XGB,held-out mean,0.999
+4,NSL-KDD,XGB,held-out sd,0.000
+4,NSL-KDD,XGB,test mean,0.789
+4,NSL-KDD,XGB,test sd,0.008
+4,UNSW-NB15,XGB,held-out mean,0.930
+4,UNSW-NB15,XGB,held-out sd,0.001
+4,UNSW-NB15,XGB,test mean,0.806
+4,UNSW-NB15,XGB,test sd,0.001
+4,CICIDS2017,XGB,held-out mean,0.998
+4,CICIDS2017,XGB,held-out sd,0.000
+4,NSL-KDD,LGBM,held-out mean,0.999
+4,NSL-KDD,LGBM,held-out sd,0.000
+4,NSL-KDD,LGBM,test mean,0.782
+4,NSL-KDD,LGBM,test sd,0.006
+4,UNSW-NB15,LGBM,held-out mean,0.930
+4,UNSW-NB15,LGBM,held-out sd,0.000
+4,UNSW-NB15,LGBM,test mean,0.807
+4,UNSW-NB15,LGBM,test sd,0.001
+4,CICIDS2017,LGBM,held-out mean,0.997
+4,CICIDS2017,LGBM,held-out sd,0.000
+5,NSL-KDD,DT,J5,1.000
+5,NSL-KDD,DT,J10,0.797
+5,NSL-KDD,DT,J20,0.877
+5,NSL-KDD,DT,RBO,0.907
+5,NSL-KDD,DT,tau,0.821
+5,NSL-KDD,RF,J5,0.620
+5,NSL-KDD,RF,J10,0.907
+5,NSL-KDD,RF,J20,0.916
+5,NSL-KDD,RF,RBO,0.890
+5,NSL-KDD,RF,tau,0.922
+5,NSL-KDD,XGB,J5,0.822
+5,NSL-KDD,XGB,J10,0.883
+5,NSL-KDD,XGB,J20,0.906
+5,NSL-KDD,XGB,RBO,0.941
+5,NSL-KDD,XGB,tau,0.920
+5,NSL-KDD,LGBM,J5,0.830
+5,NSL-KDD,LGBM,J10,0.893
+5,NSL-KDD,LGBM,J20,0.877
+5,NSL-KDD,LGBM,RBO,0.912
+5,NSL-KDD,LGBM,tau,0.930
+5,NSL-KDD,Random,J5,0.071
+5,NSL-KDD,Random,J10,0.147
+5,NSL-KDD,Random,J20,0.335
+5,NSL-KDD,Random,RBO,0.244
+5,NSL-KDD,Random,tau,-0.003
+5,UNSW-NB15,DT,J5,0.691
+5,UNSW-NB15,DT,J10,0.726
+5,UNSW-NB15,DT,J20,0.756
+5,UNSW-NB15,DT,RBO,0.903
+5,UNSW-NB15,DT,tau,0.823
+5,UNSW-NB15,RF,J5,0.793
+5,UNSW-NB15,RF,J10,0.869
+5,UNSW-NB15,RF,J20,0.851
+5,UNSW-NB15,RF,RBO,0.905
+5,UNSW-NB15,RF,tau,0.868
+5,UNSW-NB15,XGB,J5,0.785
+5,UNSW-NB15,XGB,J10,0.825
+5,UNSW-NB15,XGB,J20,0.848
+5,UNSW-NB15,XGB,RBO,0.934
+5,UNSW-NB15,XGB,tau,0.885
+5,UNSW-NB15,LGBM,J5,0.652
+5,UNSW-NB15,LGBM,J10,0.619
+5,UNSW-NB15,LGBM,J20,0.733
+5,UNSW-NB15,LGBM,RBO,0.840
+5,UNSW-NB15,LGBM,tau,0.777
+5,UNSW-NB15,Random,J5,0.072
+5,UNSW-NB15,Random,J10,0.139
+5,UNSW-NB15,Random,J20,0.316
+5,UNSW-NB15,Random,RBO,0.236
+5,UNSW-NB15,Random,tau,-0.002
+5,CICIDS2017,DT,J5,1.000
+5,CICIDS2017,DT,J10,0.802
+5,CICIDS2017,DT,J20,0.728
+5,CICIDS2017,DT,RBO,0.943
+5,CICIDS2017,DT,tau,0.680
+5,CICIDS2017,RF,J5,0.586
+5,CICIDS2017,RF,J10,0.873
+5,CICIDS2017,RF,J20,0.799
+5,CICIDS2017,RF,RBO,0.838
+5,CICIDS2017,RF,tau,0.789
+5,CICIDS2017,XGB,J5,0.844
+5,CICIDS2017,XGB,J10,0.867
+5,CICIDS2017,XGB,J20,0.780
+5,CICIDS2017,XGB,RBO,0.909
+5,CICIDS2017,XGB,tau,0.774
+5,CICIDS2017,LGBM,J5,1.000
+5,CICIDS2017,LGBM,J10,0.855
+5,CICIDS2017,LGBM,J20,0.767
+5,CICIDS2017,LGBM,RBO,0.927
+5,CICIDS2017,LGBM,tau,0.766
+5,CICIDS2017,Random,J5,0.054
+5,CICIDS2017,Random,J10,0.110
+5,CICIDS2017,Random,J20,0.240
+5,CICIDS2017,Random,RBO,0.190
+5,CICIDS2017,Random,tau,-0.001
+6,NSL-KDD,DT,"INT5, 3 runs",1.00
+6,NSL-KDD,DT,"INT5, 10 runs",1.00
+6,NSL-KDD,DT,"INT10, 3 runs",0.90
+6,NSL-KDD,DT,"INT10, 10 runs",0.70
+6,NSL-KDD,DT,"INT20, 3 runs",0.85
+6,NSL-KDD,DT,"INT20, 10 runs",0.85
+6,NSL-KDD,RF,"INT5, 3 runs",0.80
+6,NSL-KDD,RF,"INT5, 10 runs",0.60
+6,NSL-KDD,RF,"INT10, 3 runs",1.00
+6,NSL-KDD,RF,"INT10, 10 runs",0.80
+6,NSL-KDD,RF,"INT20, 3 runs",0.90
+6,NSL-KDD,RF,"INT20, 10 runs",0.85
+6,NSL-KDD,XGB,"INT5, 3 runs",0.80
+6,NSL-KDD,XGB,"INT5, 10 runs",0.80
+6,NSL-KDD,XGB,"INT10, 3 runs",0.90
+6,NSL-KDD,XGB,"INT10, 10 runs",0.90
+6,NSL-KDD,XGB,"INT20, 3 runs",0.90
+6,NSL-KDD,XGB,"INT20, 10 runs",0.90
+6,NSL-KDD,LGBM,"INT5, 3 runs",0.80
+6,NSL-KDD,LGBM,"INT5, 10 runs",0.80
+6,NSL-KDD,LGBM,"INT10, 3 runs",1.00
+6,NSL-KDD,LGBM,"INT10, 10 runs",0.70
+6,NSL-KDD,LGBM,"INT20, 3 runs",0.85
+6,NSL-KDD,LGBM,"INT20, 10 runs",0.80
+6,NSL-KDD,Random,"INT5, 3 runs",0.02
+6,NSL-KDD,Random,"INT5, 10 runs",0.00
+6,NSL-KDD,Random,"INT10, 3 runs",0.06
+6,NSL-KDD,Random,"INT10, 10 runs",0.00
+6,NSL-KDD,Random,"INT20, 3 runs",0.25
+6,NSL-KDD,Random,"INT20, 10 runs",0.00
+6,UNSW-NB15,DT,"INT5, 3 runs",0.80
+6,UNSW-NB15,DT,"INT5, 10 runs",0.60
+6,UNSW-NB15,DT,"INT10, 3 runs",0.80
+6,UNSW-NB15,DT,"INT10, 10 runs",0.70
+6,UNSW-NB15,DT,"INT20, 3 runs",0.80
+6,UNSW-NB15,DT,"INT20, 10 runs",0.60
+6,UNSW-NB15,RF,"INT5, 3 runs",1.00
+6,UNSW-NB15,RF,"INT5, 10 runs",0.80
+6,UNSW-NB15,RF,"INT10, 3 runs",0.80
+6,UNSW-NB15,RF,"INT10, 10 runs",0.80
+6,UNSW-NB15,RF,"INT20, 3 runs",0.90
+6,UNSW-NB15,RF,"INT20, 10 runs",0.80
+6,UNSW-NB15,XGB,"INT5, 3 runs",0.80
+6,UNSW-NB15,XGB,"INT5, 10 runs",0.80
+6,UNSW-NB15,XGB,"INT10, 3 runs",0.80
+6,UNSW-NB15,XGB,"INT10, 10 runs",0.60
+6,UNSW-NB15,XGB,"INT20, 3 runs",0.90
+6,UNSW-NB15,XGB,"INT20, 10 runs",0.85
+6,UNSW-NB15,LGBM,"INT5, 3 runs",0.80
+6,UNSW-NB15,LGBM,"INT5, 10 runs",0.40
+6,UNSW-NB15,LGBM,"INT10, 3 runs",0.60
+6,UNSW-NB15,LGBM,"INT10, 10 runs",0.40
+6,UNSW-NB15,LGBM,"INT20, 3 runs",0.80
+6,UNSW-NB15,LGBM,"INT20, 10 runs",0.70
+6,UNSW-NB15,Random,"INT5, 3 runs",0.02
+6,UNSW-NB15,Random,"INT5, 10 runs",0.00
+6,UNSW-NB15,Random,"INT10, 3 runs",0.05
+6,UNSW-NB15,Random,"INT10, 10 runs",0.00
+6,UNSW-NB15,Random,"INT20, 3 runs",0.23
+6,UNSW-NB15,Random,"INT20, 10 runs",0.00
+6,CICIDS2017,DT,"INT5, 3 runs",1.00
+6,CICIDS2017,DT,"INT5, 10 runs",1.00
+6,CICIDS2017,DT,"INT10, 3 runs",0.90
+6,CICIDS2017,DT,"INT10, 10 runs",0.80
+6,CICIDS2017,DT,"INT20, 3 runs",0.75
+6,CICIDS2017,DT,"INT20, 10 runs",0.70
+6,CICIDS2017,RF,"INT5, 3 runs",0.60
+6,CICIDS2017,RF,"INT5, 10 runs",0.40
+6,CICIDS2017,RF,"INT10, 3 runs",0.90
+6,CICIDS2017,RF,"INT10, 10 runs",0.80
+6,CICIDS2017,RF,"INT20, 3 runs",0.85
+6,CICIDS2017,RF,"INT20, 10 runs",0.75
+6,CICIDS2017,XGB,"INT5, 3 runs",1.00
+6,CICIDS2017,XGB,"INT5, 10 runs",0.80
+6,CICIDS2017,XGB,"INT10, 3 runs",0.90
+6,CICIDS2017,XGB,"INT10, 10 runs",0.70
+6,CICIDS2017,XGB,"INT20, 3 runs",0.80
+6,CICIDS2017,XGB,"INT20, 10 runs",0.75
+6,CICIDS2017,LGBM,"INT5, 3 runs",1.00
+6,CICIDS2017,LGBM,"INT5, 10 runs",1.00
+6,CICIDS2017,LGBM,"INT10, 3 runs",0.90
+6,CICIDS2017,LGBM,"INT10, 10 runs",0.70
+6,CICIDS2017,LGBM,"INT20, 3 runs",0.75
+6,CICIDS2017,LGBM,"INT20, 10 runs",0.65
+6,CICIDS2017,Random,"INT5, 3 runs",0.00
+6,CICIDS2017,Random,"INT5, 10 runs",0.00
+6,CICIDS2017,Random,"INT10, 3 runs",0.04
+6,CICIDS2017,Random,"INT10, 10 runs",0.00
+6,CICIDS2017,Random,"INT20, 3 runs",0.14
+6,CICIDS2017,Random,"INT20, 10 runs",0.00
+7,NSL-KDD,DT-RF,J5,0.375
+7,NSL-KDD,DT-RF,J10,0.464
+7,NSL-KDD,DT-RF,J20,0.660
+7,NSL-KDD,DT-RF,RBO,0.680
+7,NSL-KDD,DT-RF,tau,0.606
+7,NSL-KDD,DT-XGB,J5,0.429
+7,NSL-KDD,DT-XGB,J10,0.628
+7,NSL-KDD,DT-XGB,J20,0.796
+7,NSL-KDD,DT-XGB,RBO,0.757
+7,NSL-KDD,DT-XGB,tau,0.687
+7,NSL-KDD,DT-LGBM,J5,0.429
+7,NSL-KDD,DT-LGBM,J10,0.516
+7,NSL-KDD,DT-LGBM,J20,0.682
+7,NSL-KDD,DT-LGBM,RBO,0.724
+7,NSL-KDD,DT-LGBM,tau,0.615
+7,NSL-KDD,RF-XGB,J5,0.339
+7,NSL-KDD,RF-XGB,J10,0.419
+7,NSL-KDD,RF-XGB,J20,0.718
+7,NSL-KDD,RF-XGB,RBO,0.710
+7,NSL-KDD,RF-XGB,tau,0.682
+7,NSL-KDD,RF-LGBM,J5,0.339
+7,NSL-KDD,RF-LGBM,J10,0.441
+7,NSL-KDD,RF-LGBM,J20,0.861
+7,NSL-KDD,RF-LGBM,RBO,0.697
+7,NSL-KDD,RF-LGBM,tau,0.740
+7,NSL-KDD,XGB-LGBM,J5,0.619
+7,NSL-KDD,XGB-LGBM,J10,0.773
+7,NSL-KDD,XGB-LGBM,J20,0.733
+7,NSL-KDD,XGB-LGBM,RBO,0.830
+7,NSL-KDD,XGB-LGBM,tau,0.803
+7,UNSW-NB15,DT-RF,J5,0.286
+7,UNSW-NB15,DT-RF,J10,0.312
+7,UNSW-NB15,DT-RF,J20,0.623
+7,UNSW-NB15,DT-RF,RBO,0.591
+7,UNSW-NB15,DT-RF,tau,0.501
+7,UNSW-NB15,DT-XGB,J5,0.411
+7,UNSW-NB15,DT-XGB,J10,0.628
+7,UNSW-NB15,DT-XGB,J20,0.608
+7,UNSW-NB15,DT-XGB,RBO,0.731
+7,UNSW-NB15,DT-XGB,tau,0.642
+7,UNSW-NB15,DT-LGBM,J5,0.343
+7,UNSW-NB15,DT-LGBM,J10,0.551
+7,UNSW-NB15,DT-LGBM,J20,0.589
+7,UNSW-NB15,DT-LGBM,RBO,0.687
+7,UNSW-NB15,DT-LGBM,tau,0.608
+7,UNSW-NB15,RF-XGB,J5,0.452
+7,UNSW-NB15,RF-XGB,J10,0.411
+7,UNSW-NB15,RF-XGB,J20,0.627
+7,UNSW-NB15,RF-XGB,RBO,0.717
+7,UNSW-NB15,RF-XGB,tau,0.582
+7,UNSW-NB15,RF-LGBM,J5,0.435
+7,UNSW-NB15,RF-LGBM,J10,0.412
+7,UNSW-NB15,RF-LGBM,J20,0.577
+7,UNSW-NB15,RF-LGBM,RBO,0.711
+7,UNSW-NB15,RF-LGBM,tau,0.544
+7,UNSW-NB15,XGB-LGBM,J5,0.768
+7,UNSW-NB15,XGB-LGBM,J10,0.739
+7,UNSW-NB15,XGB-LGBM,J20,0.766
+7,UNSW-NB15,XGB-LGBM,RBO,0.875
+7,UNSW-NB15,XGB-LGBM,tau,0.807
+7,CICIDS2017,DT-RF,J5,0.357
+7,CICIDS2017,DT-RF,J10,0.292
+7,CICIDS2017,DT-RF,J20,0.451
+7,CICIDS2017,DT-RF,RBO,0.461
+7,CICIDS2017,DT-RF,tau,0.269
+7,CICIDS2017,DT-XGB,J5,0.500
+7,CICIDS2017,DT-XGB,J10,0.430
+7,CICIDS2017,DT-XGB,J20,0.448
+7,CICIDS2017,DT-XGB,RBO,0.473
+7,CICIDS2017,DT-XGB,tau,0.316
+7,CICIDS2017,DT-LGBM,J5,0.429
+7,CICIDS2017,DT-LGBM,J10,0.421
+7,CICIDS2017,DT-LGBM,J20,0.458
+7,CICIDS2017,DT-LGBM,RBO,0.490
+7,CICIDS2017,DT-LGBM,tau,0.249
+7,CICIDS2017,RF-XGB,J5,0.357
+7,CICIDS2017,RF-XGB,J10,0.308
+7,CICIDS2017,RF-XGB,J20,0.389
+7,CICIDS2017,RF-XGB,RBO,0.475
+7,CICIDS2017,RF-XGB,tau,0.254
+7,CICIDS2017,RF-LGBM,J5,0.357
+7,CICIDS2017,RF-LGBM,J10,0.326
+7,CICIDS2017,RF-LGBM,J20,0.386
+7,CICIDS2017,RF-LGBM,RBO,0.518
+7,CICIDS2017,RF-LGBM,tau,0.256
+7,CICIDS2017,XGB-LGBM,J5,0.900
+7,CICIDS2017,XGB-LGBM,J10,0.742
+7,CICIDS2017,XGB-LGBM,J20,0.682
+7,CICIDS2017,XGB-LGBM,RBO,0.845
+7,CICIDS2017,XGB-LGBM,tau,0.656
+8,NSL-KDD,Path TreeSHAP (main),J5 within,0.818
+8,NSL-KDD,Path TreeSHAP (main),J5 between,0.422
+8,NSL-KDD,Path TreeSHAP (main),RBO within,0.912
+8,NSL-KDD,Path TreeSHAP (main),RBO between,0.733
+8,NSL-KDD,Path TreeSHAP (main),RBO gap,0.179
+8,NSL-KDD,Path TreeSHAP (main),CI low,0.163
+8,NSL-KDD,Path TreeSHAP (main),CI high,0.195
+8,NSL-KDD,"Interventional, probability",J5 within,0.715
+8,NSL-KDD,"Interventional, probability",J5 between,0.501
+8,NSL-KDD,"Interventional, probability",RBO within,0.898
+8,NSL-KDD,"Interventional, probability",RBO between,0.785
+8,NSL-KDD,"Interventional, probability",RBO gap,0.114
+8,NSL-KDD,"Interventional, probability",CI low,0.105
+8,NSL-KDD,"Interventional, probability",CI high,0.122
+8,NSL-KDD,"Interventional, native scale",J5 within,0.683
+8,NSL-KDD,"Interventional, native scale",J5 between,0.512
+8,NSL-KDD,"Interventional, native scale",RBO within,0.887
+8,NSL-KDD,"Interventional, native scale",RBO between,0.768
+8,NSL-KDD,"Interventional, native scale",RBO gap,0.119
+8,NSL-KDD,"Interventional, native scale",CI low,0.106
+8,NSL-KDD,"Interventional, native scale",CI high,0.129
+8,NSL-KDD,Permutation importance,J5 within,0.699
+8,NSL-KDD,Permutation importance,J5 between,0.381
+8,NSL-KDD,Permutation importance,RBO within,0.873
+8,NSL-KDD,Permutation importance,RBO between,0.688
+8,NSL-KDD,Permutation importance,RBO gap,0.186
+8,NSL-KDD,Permutation importance,CI low,0.173
+8,NSL-KDD,Permutation importance,CI high,0.201
+8,NSL-KDD,Other settings (path),J5 within,0.825
+8,NSL-KDD,Other settings (path),J5 between,0.419
+8,NSL-KDD,Other settings (path),RBO within,0.927
+8,NSL-KDD,Other settings (path),RBO between,0.731
+8,NSL-KDD,Other settings (path),RBO gap,0.196
+8,NSL-KDD,Other settings (path),CI low,0.181
+8,NSL-KDD,Other settings (path),CI high,0.208
+8,UNSW-NB15,Path TreeSHAP (main),J5 within,0.730
+8,UNSW-NB15,Path TreeSHAP (main),J5 between,0.449
+8,UNSW-NB15,Path TreeSHAP (main),RBO within,0.895
+8,UNSW-NB15,Path TreeSHAP (main),RBO between,0.719
+8,UNSW-NB15,Path TreeSHAP (main),RBO gap,0.177
+8,UNSW-NB15,Path TreeSHAP (main),CI low,0.166
+8,UNSW-NB15,Path TreeSHAP (main),CI high,0.188
+8,UNSW-NB15,"Interventional, probability",J5 within,0.692
+8,UNSW-NB15,"Interventional, probability",J5 between,0.508
+8,UNSW-NB15,"Interventional, probability",RBO within,0.874
+8,UNSW-NB15,"Interventional, probability",RBO between,0.738
+8,UNSW-NB15,"Interventional, probability",RBO gap,0.136
+8,UNSW-NB15,"Interventional, probability",CI low,0.128
+8,UNSW-NB15,"Interventional, probability",CI high,0.144
+8,UNSW-NB15,"Interventional, native scale",J5 within,0.687
+8,UNSW-NB15,"Interventional, native scale",J5 between,0.445
+8,UNSW-NB15,"Interventional, native scale",RBO within,0.862
+8,UNSW-NB15,"Interventional, native scale",RBO between,0.715
+8,UNSW-NB15,"Interventional, native scale",RBO gap,0.147
+8,UNSW-NB15,"Interventional, native scale",CI low,0.137
+8,UNSW-NB15,"Interventional, native scale",CI high,0.159
+8,UNSW-NB15,Permutation importance,J5 within,0.613
+8,UNSW-NB15,Permutation importance,J5 between,0.361
+8,UNSW-NB15,Permutation importance,RBO within,0.833
+8,UNSW-NB15,Permutation importance,RBO between,0.674
+8,UNSW-NB15,Permutation importance,RBO gap,0.160
+8,UNSW-NB15,Permutation importance,CI low,0.146
+8,UNSW-NB15,Permutation importance,CI high,0.177
+8,UNSW-NB15,Other settings (path),J5 within,0.719
+8,UNSW-NB15,Other settings (path),J5 between,0.431
+8,UNSW-NB15,Other settings (path),RBO within,0.902
+8,UNSW-NB15,Other settings (path),RBO between,0.711
+8,UNSW-NB15,Other settings (path),RBO gap,0.190
+8,UNSW-NB15,Other settings (path),CI low,0.186
+8,UNSW-NB15,Other settings (path),CI high,0.195
+8,CICIDS2017,Path TreeSHAP (main),J5 within,0.858
+8,CICIDS2017,Path TreeSHAP (main),J5 between,0.483
+8,CICIDS2017,Path TreeSHAP (main),RBO within,0.904
+8,CICIDS2017,Path TreeSHAP (main),RBO between,0.544
+8,CICIDS2017,Path TreeSHAP (main),RBO gap,0.361
+8,CICIDS2017,Path TreeSHAP (main),CI low,0.349
+8,CICIDS2017,Path TreeSHAP (main),CI high,0.371
+8,CICIDS2017,"Interventional, probability",J5 within,0.805
+8,CICIDS2017,"Interventional, probability",J5 between,0.483
+8,CICIDS2017,"Interventional, probability",RBO within,0.878
+8,CICIDS2017,"Interventional, probability",RBO between,0.598
+8,CICIDS2017,"Interventional, probability",RBO gap,0.279
+8,CICIDS2017,"Interventional, probability",CI low,0.259
+8,CICIDS2017,"Interventional, probability",CI high,0.300
+8,CICIDS2017,"Interventional, native scale",J5 within,0.788
+8,CICIDS2017,"Interventional, native scale",J5 between,0.468
+8,CICIDS2017,"Interventional, native scale",RBO within,0.877
+8,CICIDS2017,"Interventional, native scale",RBO between,0.592
+8,CICIDS2017,"Interventional, native scale",RBO gap,0.285
+8,CICIDS2017,"Interventional, native scale",CI low,0.274
+8,CICIDS2017,"Interventional, native scale",CI high,0.296
+8,CICIDS2017,Permutation importance,J5 within,0.829
+8,CICIDS2017,Permutation importance,J5 between,0.417
+8,CICIDS2017,Permutation importance,RBO within,0.840
+8,CICIDS2017,Permutation importance,RBO between,0.517
+8,CICIDS2017,Permutation importance,RBO gap,0.324
+8,CICIDS2017,Permutation importance,CI low,0.308
+8,CICIDS2017,Permutation importance,CI high,0.339
+8,CICIDS2017,Other settings (path),J5 within,0.748
+8,CICIDS2017,Other settings (path),J5 between,0.441
+8,CICIDS2017,Other settings (path),RBO within,0.849
+8,CICIDS2017,Other settings (path),RBO between,0.532
+8,CICIDS2017,Other settings (path),RBO gap,0.317
+8,CICIDS2017,Other settings (path),CI low,0.307
+8,CICIDS2017,Other settings (path),CI high,0.326
+9,NSL-KDD,DT,J5 A-B,1.00
+9,NSL-KDD,DT,J5 A-T,0.93
+9,NSL-KDD,DT,RBO A-B,0.979
+9,NSL-KDD,DT,RBO A-T,0.944
+9,NSL-KDD,DT,tau A-B,0.981
+9,NSL-KDD,DT,tau A-T,0.934
+9,NSL-KDD,RF,J5 A-B,1.00
+9,NSL-KDD,RF,J5 A-T,0.78
+9,NSL-KDD,RF,RBO A-B,0.991
+9,NSL-KDD,RF,RBO A-T,0.933
+9,NSL-KDD,RF,tau A-B,0.987
+9,NSL-KDD,RF,tau A-T,0.929
+9,NSL-KDD,XGB,J5 A-B,1.00
+9,NSL-KDD,XGB,J5 A-T,0.80
+9,NSL-KDD,XGB,RBO A-B,0.995
+9,NSL-KDD,XGB,RBO A-T,0.920
+9,NSL-KDD,XGB,tau A-B,0.993
+9,NSL-KDD,XGB,tau A-T,0.914
+9,NSL-KDD,LGBM,J5 A-B,1.00
+9,NSL-KDD,LGBM,J5 A-T,0.90
+9,NSL-KDD,LGBM,RBO A-B,0.992
+9,NSL-KDD,LGBM,RBO A-T,0.919
+9,NSL-KDD,LGBM,tau A-B,0.985
+9,NSL-KDD,LGBM,tau A-T,0.919
+9,UNSW-NB15,DT,J5 A-B,0.97
+9,UNSW-NB15,DT,J5 A-T,0.73
+9,UNSW-NB15,DT,RBO A-B,0.975
+9,UNSW-NB15,DT,RBO A-T,0.934
+9,UNSW-NB15,DT,tau A-B,0.966
+9,UNSW-NB15,DT,tau A-T,0.932
+9,UNSW-NB15,RF,J5 A-B,0.93
+9,UNSW-NB15,RF,J5 A-T,0.80
+9,UNSW-NB15,RF,RBO A-B,0.990
+9,UNSW-NB15,RF,RBO A-T,0.959
+9,UNSW-NB15,RF,tau A-B,0.985
+9,UNSW-NB15,RF,tau A-T,0.956
+9,UNSW-NB15,XGB,J5 A-B,1.00
+9,UNSW-NB15,XGB,J5 A-T,0.90
+9,UNSW-NB15,XGB,RBO A-B,0.984
+9,UNSW-NB15,XGB,RBO A-T,0.962
+9,UNSW-NB15,XGB,tau A-B,0.980
+9,UNSW-NB15,XGB,tau A-T,0.950
+9,UNSW-NB15,LGBM,J5 A-B,0.97
+9,UNSW-NB15,LGBM,J5 A-T,0.90
+9,UNSW-NB15,LGBM,RBO A-B,0.983
+9,UNSW-NB15,LGBM,RBO A-T,0.962
+9,UNSW-NB15,LGBM,tau A-B,0.980
+9,UNSW-NB15,LGBM,tau A-T,0.952
+10,NSL-KDD,DT,across seeds,0.694
+10,NSL-KDD,DT,records below 0.5 (%),1.7
+10,NSL-KDD,DT,across detectors,0.413
+10,NSL-KDD,DT,random,0.071
+10,NSL-KDD,RF,across seeds,0.733
+10,NSL-KDD,RF,records below 0.5 (%),0.8
+10,NSL-KDD,RF,across detectors,0.438
+10,NSL-KDD,RF,random,0.071
+10,NSL-KDD,XGB,across seeds,0.810
+10,NSL-KDD,XGB,records below 0.5 (%),0.0
+10,NSL-KDD,XGB,across detectors,0.473
+10,NSL-KDD,XGB,random,0.071
+10,NSL-KDD,LGBM,across seeds,0.785
+10,NSL-KDD,LGBM,records below 0.5 (%),0.4
+10,NSL-KDD,LGBM,across detectors,0.481
+10,NSL-KDD,LGBM,random,0.071
+10,UNSW-NB15,DT,across seeds,0.548
+10,UNSW-NB15,DT,records below 0.5 (%),40.2
+10,UNSW-NB15,DT,across detectors,0.340
+10,UNSW-NB15,DT,random,0.070
+10,UNSW-NB15,RF,across seeds,0.808
+10,UNSW-NB15,RF,records below 0.5 (%),0.7
+10,UNSW-NB15,RF,across detectors,0.354
+10,UNSW-NB15,RF,random,0.070
+10,UNSW-NB15,XGB,across seeds,0.715
+10,UNSW-NB15,XGB,records below 0.5 (%),1.9
+10,UNSW-NB15,XGB,across detectors,0.438
+10,UNSW-NB15,XGB,random,0.070
+10,UNSW-NB15,LGBM,across seeds,0.597
+10,UNSW-NB15,LGBM,records below 0.5 (%),16.4
+10,UNSW-NB15,LGBM,across detectors,0.425
+10,UNSW-NB15,LGBM,random,0.070
+10,CICIDS2017,DT,across seeds,0.856
+10,CICIDS2017,DT,records below 0.5 (%),2.3
+10,CICIDS2017,DT,across detectors,0.344
+10,CICIDS2017,DT,random,0.053
+10,CICIDS2017,RF,across seeds,0.607
+10,CICIDS2017,RF,records below 0.5 (%),9.9
+10,CICIDS2017,RF,across detectors,0.309
+10,CICIDS2017,RF,random,0.053
+10,CICIDS2017,XGB,across seeds,0.788
+10,CICIDS2017,XGB,records below 0.5 (%),0.6
+10,CICIDS2017,XGB,across detectors,0.406
+10,CICIDS2017,XGB,random,0.053
+10,CICIDS2017,LGBM,across seeds,0.743
+10,CICIDS2017,LGBM,records below 0.5 (%),3.5
+10,CICIDS2017,LGBM,across detectors,0.391
+10,CICIDS2017,LGBM,random,0.053
+11,NSL-KDD,DT,"J5, m = 1",1.000
+11,NSL-KDD,DT,"J5, m = 3",1.000
+11,NSL-KDD,DT,"J5, m = 5",1.000
+11,NSL-KDD,DT,"RBO, m = 1",0.907
+11,NSL-KDD,DT,"RBO, m = 5",0.927
+11,NSL-KDD,DT,z5,5.38
+11,NSL-KDD,RF,"J5, m = 1",0.620
+11,NSL-KDD,RF,"J5, m = 3",0.604
+11,NSL-KDD,RF,"J5, m = 5",0.640
+11,NSL-KDD,RF,"RBO, m = 1",0.890
+11,NSL-KDD,RF,"RBO, m = 5",0.933
+11,NSL-KDD,RF,z5,0.18
+11,NSL-KDD,XGB,"J5, m = 1",0.822
+11,NSL-KDD,XGB,"J5, m = 3",0.946
+11,NSL-KDD,XGB,"J5, m = 5",0.984
+11,NSL-KDD,XGB,"RBO, m = 1",0.941
+11,NSL-KDD,XGB,"RBO, m = 5",0.977
+11,NSL-KDD,XGB,z5,0.71
+11,NSL-KDD,LGBM,"J5, m = 1",0.830
+11,NSL-KDD,LGBM,"J5, m = 3",0.937
+11,NSL-KDD,LGBM,"J5, m = 5",0.992
+11,NSL-KDD,LGBM,"RBO, m = 1",0.912
+11,NSL-KDD,LGBM,"RBO, m = 5",0.961
+11,NSL-KDD,LGBM,z5,0.72
+11,NSL-KDD,Consensus,"J5, m = 1",0.817
+11,NSL-KDD,Consensus,"J5, m = 3",1.000
+11,NSL-KDD,Consensus,"J5, m = 5",1.000
+11,NSL-KDD,Consensus,"RBO, m = 1",0.945
+11,NSL-KDD,Consensus,"RBO, m = 5",0.972
+11,NSL-KDD,Consensus,z5,1.18
+11,UNSW-NB15,DT,"J5, m = 1",0.691
+11,UNSW-NB15,DT,"J5, m = 3",0.711
+11,UNSW-NB15,DT,"J5, m = 5",0.679
+11,UNSW-NB15,DT,"RBO, m = 1",0.903
+11,UNSW-NB15,DT,"RBO, m = 5",0.945
+11,UNSW-NB15,DT,z5,0.04
+11,UNSW-NB15,RF,"J5, m = 1",0.793
+11,UNSW-NB15,RF,"J5, m = 3",0.928
+11,UNSW-NB15,RF,"J5, m = 5",0.976
+11,UNSW-NB15,RF,"RBO, m = 1",0.905
+11,UNSW-NB15,RF,"RBO, m = 5",0.937
+11,UNSW-NB15,RF,z5,0.77
+11,UNSW-NB15,XGB,"J5, m = 1",0.785
+11,UNSW-NB15,XGB,"J5, m = 3",0.794
+11,UNSW-NB15,XGB,"J5, m = 5",0.690
+11,UNSW-NB15,XGB,"RBO, m = 1",0.934
+11,UNSW-NB15,XGB,"RBO, m = 5",0.961
+11,UNSW-NB15,XGB,z5,0.02
+11,UNSW-NB15,LGBM,"J5, m = 1",0.652
+11,UNSW-NB15,LGBM,"J5, m = 3",0.632
+11,UNSW-NB15,LGBM,"J5, m = 5",0.578
+11,UNSW-NB15,LGBM,"RBO, m = 1",0.840
+11,UNSW-NB15,LGBM,"RBO, m = 5",0.814
+11,UNSW-NB15,LGBM,z5,0.05
+11,UNSW-NB15,Consensus,"J5, m = 1",0.874
+11,UNSW-NB15,Consensus,"J5, m = 3",1.000
+11,UNSW-NB15,Consensus,"J5, m = 5",1.000
+11,UNSW-NB15,Consensus,"RBO, m = 1",0.929
+11,UNSW-NB15,Consensus,"RBO, m = 5",0.970
+11,UNSW-NB15,Consensus,z5,2.65
+11,CICIDS2017,DT,"J5, m = 1",1.000
+11,CICIDS2017,DT,"J5, m = 3",1.000
+11,CICIDS2017,DT,"J5, m = 5",1.000
+11,CICIDS2017,DT,"RBO, m = 1",0.943
+11,CICIDS2017,DT,"RBO, m = 5",0.971
+11,CICIDS2017,DT,z5,4.36
+11,CICIDS2017,RF,"J5, m = 1",0.586
+11,CICIDS2017,RF,"J5, m = 3",0.687
+11,CICIDS2017,RF,"J5, m = 5",0.690
+11,CICIDS2017,RF,"RBO, m = 1",0.838
+11,CICIDS2017,RF,"RBO, m = 5",0.923
+11,CICIDS2017,RF,z5,0.08
+11,CICIDS2017,XGB,"J5, m = 1",0.844
+11,CICIDS2017,XGB,"J5, m = 3",0.817
+11,CICIDS2017,XGB,"J5, m = 5",0.820
+11,CICIDS2017,XGB,"RBO, m = 1",0.909
+11,CICIDS2017,XGB,"RBO, m = 5",0.960
+11,CICIDS2017,XGB,z5,0.19
+11,CICIDS2017,LGBM,"J5, m = 1",1.000
+11,CICIDS2017,LGBM,"J5, m = 3",1.000
+11,CICIDS2017,LGBM,"J5, m = 5",1.000
+11,CICIDS2017,LGBM,"RBO, m = 1",0.927
+11,CICIDS2017,LGBM,"RBO, m = 5",0.956
+11,CICIDS2017,LGBM,z5,1.99
+11,CICIDS2017,Consensus,"J5, m = 1",1.000
+11,CICIDS2017,Consensus,"J5, m = 3",1.000
+11,CICIDS2017,Consensus,"J5, m = 5",1.000
+11,CICIDS2017,Consensus,"RBO, m = 1",0.966
+11,CICIDS2017,Consensus,"RBO, m = 5",0.989
+11,CICIDS2017,Consensus,z5,2.06
+A2,NSL-KDD,DT,F1 all,0.783
+A2,NSL-KDD,DT,F1 clean,0.774
+A2,NSL-KDD,DT,RBO all,0.944
+A2,NSL-KDD,DT,RBO clean,0.928
+A2,NSL-KDD,DT,tau all,0.934
+A2,NSL-KDD,DT,tau clean,0.934
+A2,NSL-KDD,RF,F1 all,0.754
+A2,NSL-KDD,RF,F1 clean,0.742
+A2,NSL-KDD,RF,RBO all,0.933
+A2,NSL-KDD,RF,RBO clean,0.938
+A2,NSL-KDD,RF,tau all,0.929
+A2,NSL-KDD,RF,tau clean,0.934
+A2,NSL-KDD,XGB,F1 all,0.789
+A2,NSL-KDD,XGB,F1 clean,0.780
+A2,NSL-KDD,XGB,RBO all,0.920
+A2,NSL-KDD,XGB,RBO clean,0.918
+A2,NSL-KDD,XGB,tau all,0.914
+A2,NSL-KDD,XGB,tau clean,0.915
+A2,NSL-KDD,LGBM,F1 all,0.782
+A2,NSL-KDD,LGBM,F1 clean,0.773
+A2,NSL-KDD,LGBM,RBO all,0.919
+A2,NSL-KDD,LGBM,RBO clean,0.919
+A2,NSL-KDD,LGBM,tau all,0.919
+A2,NSL-KDD,LGBM,tau clean,0.917
+A2,UNSW-NB15,DT,F1 all,0.794
+A2,UNSW-NB15,DT,F1 clean,0.791
+A2,UNSW-NB15,DT,RBO all,0.934
+A2,UNSW-NB15,DT,RBO clean,0.920
+A2,UNSW-NB15,DT,tau all,0.932
+A2,UNSW-NB15,DT,tau clean,0.925
+A2,UNSW-NB15,RF,F1 all,0.798
+A2,UNSW-NB15,RF,F1 clean,0.796
+A2,UNSW-NB15,RF,RBO all,0.959
+A2,UNSW-NB15,RF,RBO clean,0.958
+A2,UNSW-NB15,RF,tau all,0.956
+A2,UNSW-NB15,RF,tau clean,0.951
+A2,UNSW-NB15,XGB,F1 all,0.806
+A2,UNSW-NB15,XGB,F1 clean,0.805
+A2,UNSW-NB15,XGB,RBO all,0.962
+A2,UNSW-NB15,XGB,RBO clean,0.956
+A2,UNSW-NB15,XGB,tau all,0.950
+A2,UNSW-NB15,XGB,tau clean,0.947
+A2,UNSW-NB15,LGBM,F1 all,0.807
+A2,UNSW-NB15,LGBM,F1 clean,0.806
+A2,UNSW-NB15,LGBM,RBO all,0.962
+A2,UNSW-NB15,LGBM,RBO clean,0.963
+A2,UNSW-NB15,LGBM,tau all,0.952
+A2,UNSW-NB15,LGBM,tau clean,0.949
+A1,NSL-KDD,test,rows,22541
+A1,NSL-KDD,test,in training,520
+A1,NSL-KDD,test,in training (%),2.31
+A1,NSL-KDD,test,"in training, same label",485
+A1,NSL-KDD,test,"in training, same label (%)",2.15
+A1,NSL-KDD,test,in held-out,145
+A1,NSL-KDD,held-out,in training,3
+A1,NSL-KDD,held-out,rows,25193
+A1,NSL-KDD,sample T,rows,2000
+A1,NSL-KDD,sample T,in training,61
+A1,NSL-KDD,sample T,in training (%),3.05
+A1,NSL-KDD,sample T,"in training, same label",58
+A1,NSL-KDD,sample T,"in training, same label (%)",2.90
+A1,NSL-KDD,sample T,in held-out,12
+A1,UNSW-NB15,test,rows,53952
+A1,UNSW-NB15,test,in training,1065
+A1,UNSW-NB15,test,in training (%),1.97
+A1,UNSW-NB15,test,"in training, same label",905
+A1,UNSW-NB15,test,"in training, same label (%)",1.68
+A1,UNSW-NB15,test,in held-out,269
+A1,UNSW-NB15,held-out,in training,70
+A1,UNSW-NB15,held-out,rows,20254
+A1,UNSW-NB15,sample T,rows,2000
+A1,UNSW-NB15,sample T,in training,39
+A1,UNSW-NB15,sample T,in training (%),1.95
+A1,UNSW-NB15,sample T,"in training, same label",37
+A1,UNSW-NB15,sample T,"in training, same label (%)",1.85
+A1,UNSW-NB15,sample T,in held-out,8
+A1,CICIDS2017,held-out,in training,6
+A1,CICIDS2017,held-out,rows,60000
+A1,CICIDS2017-days,test,rows,1017874
+A1,CICIDS2017-days,test,in training,4832
+A1,CICIDS2017-days,test,in training (%),0.47
+A1,CICIDS2017-days,test,"in training, same label",4822
+A1,CICIDS2017-days,test,"in training, same label (%)",0.47
+A1,CICIDS2017-days,test,in held-out,1204
+A1,CICIDS2017-days,held-out,in training,2
+A1,CICIDS2017-days,held-out,rows,60000
+A1,CICIDS2017-days,sample T,rows,2000
+A1,CICIDS2017-days,sample T,in training,11
+A1,CICIDS2017-days,sample T,in training (%),0.55
+A1,CICIDS2017-days,sample T,"in training, same label",11
+A1,CICIDS2017-days,sample T,"in training, same label (%)",0.55
+A1,CICIDS2017-days,sample T,in held-out,3

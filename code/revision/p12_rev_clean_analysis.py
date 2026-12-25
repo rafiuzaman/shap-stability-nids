@@ -1,4 +1,5 @@
-"""P12 revision 3: held-out versus test comparison on the test rows that do not occur in the training file.
+"""P12 revision 3: held-out versus test comparison on the test rows that occur neither in the training
+nor in the held-out partition.
 Inputs: arrays of p12_rev_clean_test.py (new sample T), of p12_rev_rerun.py (samples A and their predictions) and the main
 results of seeds 42-51 (importance on A and B, performance).
   * clean_performance.csv : attack-class F1 and accuracy on the full and on the overlap-free test partition

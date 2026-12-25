@@ -42,8 +42,8 @@ box(80, 37, 20, 12, "(a) Retraining:\nseed vs seed\n(45 pairs, sample A)", fc="#
 box(80, 22, 20, 12, "(b) Model family:\ndetector vs detector\n(same seed)", fc="#fbefe8")
 box(80, 7, 20, 12, "(c) Distribution:\nA–T vs control A–B\n(same model)", fc="#fbefe8")
 arr(75, 19.5, 80, 43); arr(75, 19.5, 80, 28); arr(75, 19.5, 80, 13)
-box(27, 1, 50, 9, "(d) Seed averaging (m = 1, 2, 3, 5 seeds), top-k boundary gap\nand cross-family consensus ranking", fc="#eef6ef")
-arr(65.5, 15, 60, 11)
+box(23, 1, 54, 9, "(d) Seed averaging (m = 1, 2, 3, 5 seeds), top-k boundary gap\nand cross-family consensus ranking", fc="#eef6ef")
+arr(65.5, 15, 65.5, 10)
 fig.savefig(FIG + "fig1_design.png", dpi=600, bbox_inches="tight"); plt.close(fig)
 
 # ---------- Figure 2: within-detector agreement with bootstrap CI and random baseline

@@ -1,4 +1,5 @@
-"""P12 revision 3: re-run of the held-out versus test comparison without the test rows that also occur in the training file.
+"""P12 revision 3: re-run of the held-out versus test comparison without the test rows that also occur in the training or
+in the held-out partition.
 The detectors of seeds 42-51 are rebuilt exactly. Every row of the test partition whose feature vector occurs in the training
 or in the held-out partition is removed, a new stratified sample T of 2,000 records is drawn from the rest with the same fixed
 seed, and performance, predictions and path-dependent SHAP values on T are saved. Samples A and B do not change, so their

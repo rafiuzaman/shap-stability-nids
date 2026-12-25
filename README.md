@@ -59,7 +59,8 @@ Releases v1.0.0 and v1.0.1 were incomplete here: they held `global_importance.cs
 | `time_split_raw` | The same for the time-based split (path-dependent only) |
 | `perm_hparam_raw` | Global importance per seed for permutation importance and the further settings |
 | `audit_v1` | Overlap between the training and the evaluation partitions and SHA-256 checksums of all partitions and source files |
-| `clean_test_v1` | Held-out versus test comparison without the test rows that occur in the training file, with its arrays in `raw/` |
+| `clean_test_v1` | Held-out versus test comparison without the test rows that occur in the training or in the held-out partition (664 rows of NSL-KDD, 1,304 of UNSW-NB15 and 6,034 of the time-based split), with its arrays in `raw/` |
+| `check_v1` | Every printed number of Tables 4 to 11, A1 and A2 and the numbers of the running text next to the value recomputed from the deposit |
 
 Trained models are not deposited; every script rebuilds them from the seed. The only data records in the deposit are the
 2,000-record evaluation samples and the 100-record backgrounds in the `meta_*.npz` files.
@@ -93,8 +94,10 @@ pip install -r requirements.txt
 python code/experiment/P12_run_v2.0.py --papers-dir DIR --seeds 42 43 44 45 46 47 48 49 50 51
 ```
 
-The full main experiment took 126 minutes on a two-core virtual machine. Each revision script prints its usage
-when run without arguments; the first lines of each script describe what it computes.
+The full main experiment took 126 minutes on a two-core virtual machine. The deposit reproduces the analysis from the per-seed
+results, but not this training run, because the datasets and the trained models are not included: to repeat the training, obtain
+the datasets from their providers and run the command above. The first lines of each
+revision script describe what it computes and show its arguments.
 
 The tables and figures are rebuilt from the deposited results, without the datasets, by the commands below (Linux or macOS shell).
 They reproduce the CSV files that they write exactly; the figures can differ in rendering with the matplotlib version.
@@ -106,7 +109,18 @@ R=results/revision; E=code/experiment/P12_run_v2.0.py
 python code/revision/p12_rev_r12_r21.py $E $R/rerun $R/out4 NSL-KDD UNSW-NB15 CICIDS2017
 python code/revision/p12_rev_r12_r21.py $E $R/time_split_raw $R/days_v1 CICIDS2017-days
 python code/revision/p12_rev_clean_analysis.py $E $R/clean_test_v1/raw results/main_seeds_42-51 $R/clean_test_v1 --arrays $R/rerun $R/time_split_raw
+python code/revision/p12_rev_extra_analysis.py $E results/main_seeds_42-51 $R/extra_v1 --extra $R/perm_hparam_raw --seeds results/new_seeds_52-71/cloud_NSL-KDD_UNSW-NB15 results/new_seeds_52-71/vmlp_all_datasets
+python code/revision/p12_rev_analysis.py results/main_seeds_42-51 $R/out1
 ```
+
+The numbers printed in the paper are compared with the deposited files by
+
+```
+python code/revision/p12_rev_check_numbers.py
+```
+
+which recomputes the agreement measures, the boundary gap and the consensus with its own code, writes `check_tables.csv` and
+`check_text.csv` to `results/revision/check_v1/` and prints the number of mismatches (0 for the paper as revised).
 
 ## Reproducibility notes
 

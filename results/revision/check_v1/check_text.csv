@@ -1,0 +1,218 @@
+section,statement,printed,recomputed,match
+"Abstract, 4.2","RBO within a detector, lowest",0.84,0.837802791518409,True
+"Abstract, 4.2","RBO within a detector, highest",0.94,0.9427352011786043,True
+"Abstract, 4.2","top-5 Jaccard of the least stable detector per dataset, lowest",0.59,0.5862433862433861,True
+"Abstract, 4.2","top-5 Jaccard of the least stable detector per dataset, highest",0.65,0.6518518518518518,True
+Abstract,"top-5 Jaccard between families, lowest",0.42,0.4216269841269841,True
+Abstract,"top-5 Jaccard between families, highest",0.48,0.4833333333333333,True
+Abstract,"top-5 Jaccard within detectors, lowest",0.73,0.73015873015873,True
+Abstract,"top-5 Jaccard within detectors, highest",0.86,0.8576719576719576,True
+1,"three-run top-5 intersection, lowest",0.6,0.6,True
+1,"three-run top-5 intersection, highest",1.0,1.0,True
+1,lowest ten-run top-5 intersection,0.4,0.4,True
+4.1,"held-out F1, NSL-KDD, lowest",0.998,0.9977291818081477,True
+4.1,"held-out F1, NSL-KDD, highest",0.999,0.9992918299809828,True
+4.1,"held-out F1, CICIDS2017, lowest",0.994,0.9944846598010015,True
+4.1,"held-out F1, CICIDS2017, highest",0.998,0.9977677993322898,True
+4.1,"held-out F1 of the ensembles, UNSW-NB15, lowest",0.925,0.9246967676557303,True
+4.1,"held-out F1 of the ensembles, UNSW-NB15, highest",0.930,0.9303599504039148,True
+4.1,"largest difference between the ensembles, UNSW-NB15",0.006,0.005663182748184559,True
+4.1,"DT below the closest ensemble, UNSW-NB15",0.02,0.019344755766061428,True
+4.1,"test F1, NSL-KDD, lowest",0.754,0.753551197700123,True
+4.1,"test F1, NSL-KDD, highest",0.789,0.7885527142289785,True
+4.1,"test F1, UNSW-NB15, lowest",0.794,0.7935515177162736,True
+4.1,"test F1, UNSW-NB15, highest",0.807,0.8070743885275208,True
+4.1,largest SD of F1,0.011,0.01120167468127747,True
+4.1,F1 of RF on NSL-KDD without the removed rows,0.742,0.742227725278689,True
+4.1,"F1 of RF on NSL-KDD, all rows",0.754,0.753551197700123,True
+4.1,"largest F1 drop on NSL-KDD, difference of the values printed in Table A2",0.012,0.012,True
+4.1,F1 of DT on UNSW-NB15 without the removed rows,0.791,0.7912063421632611,True
+4.1,"F1 of DT on UNSW-NB15, all rows",0.794,0.7935515177162736,True
+4.1,"largest F1 drop on UNSW-NB15, difference of the values printed in Table A2",0.003,0.003,True
+4.2,"smallest lower bound, top-5 Jaccard",0.49,0.4946428571428571,True
+4.2,"smallest lower bound, RBO",0.75,0.7547487965971467,True
+4.2,"random top-5 Jaccard, lowest",0.05,0.0539345238095238,True
+4.2,"random top-5 Jaccard, highest",0.07,0.0719305555555555,True
+4.2,"random RBO, lowest",0.19,0.1899485996031655,True
+4.2,"random RBO, highest",0.24,0.2439716537105271,True
+4.2,"RF below XGBoost, top-5 Jaccard, NSL-KDD",0.20,0.2021164021164019,True
+4.2,"RF below XGBoost, top-5 Jaccard, CICIDS2017",0.26,0.2582010582010582,True
+4.2,"DT below the ensembles, tau, NSL-KDD and CICIDS2017, lowest",0.09,0.0859697369906872,True
+4.2,"DT below the ensembles, tau, NSL-KDD and CICIDS2017, highest",0.11,0.1096332194776991,True
+4.2,"LightGBM below XGBoost, RBO, UNSW-NB15",0.09,0.0940034211439748,True
+4.2,"LightGBM below XGBoost, tau, UNSW-NB15",0.11,0.1080348954054924,True
+4.3,cases with a three-run intersection of 0.8 or 1.0,11,11.0,True
+4.3,"top-10 intersection, three runs, lowest",0.6,0.6,True
+4.3,"top-10 intersection, three runs, highest",1.0,1.0,True
+4.3,"top-10 intersection, ten runs, lowest",0.4,0.4,True
+4.3,"top-10 intersection, ten runs, highest",0.9,0.9,True
+4.3,"random top-20 intersection, three runs, lowest",0.14,0.1446,True
+4.3,"random top-20 intersection, three runs, highest",0.25,0.2495,True
+4.4,"within RBO, NSL-KDD",0.912,0.912453483168363,True
+4.4,"between RBO, NSL-KDD",0.733,0.7329979513830491,True
+4.4,"RBO gap, NSL-KDD",0.18,0.1794555317853139,True
+4.4,"RBO gap, CI low, NSL-KDD",0.16,0.1633331077966062,True
+4.4,"RBO gap, CI high, NSL-KDD",0.19,0.1946643785967482,True
+4.4,"within RBO, UNSW-NB15",0.895,0.8954898101208638,True
+4.4,"between RBO, UNSW-NB15",0.719,0.7187392441958333,True
+4.4,"RBO gap, UNSW-NB15",0.18,0.1767505659250304,True
+4.4,"RBO gap, CI low, UNSW-NB15",0.17,0.1663237607571022,True
+4.4,"RBO gap, CI high, UNSW-NB15",0.19,0.1879312672145923,True
+4.4,"within RBO, CICIDS2017",0.904,0.904098958858216,True
+4.4,"between RBO, CICIDS2017",0.544,0.5435864595358486,True
+4.4,"RBO gap, CICIDS2017",0.36,0.3605124993223675,True
+4.4,"RBO gap, CI low, CICIDS2017",0.35,0.3485741703602115,True
+4.4,"RBO gap, CI high, CICIDS2017",0.37,0.3711307736752998,True
+4.4,"RBO of XGBoost-LightGBM, lowest",0.83,0.8300020505467277,True
+4.4,"RBO of XGBoost-LightGBM, highest",0.88,0.8751135115398163,True
+4.4,"RBO of DT-RF, lowest",0.46,0.4607339591855446,True
+4.4,"RBO of DT-RF, highest",0.68,0.680491750100672,True
+4.4,"RBO of the other pairs, CICIDS2017, lowest",0.46,0.4607339591855446,True
+4.4,"RBO of the other pairs, CICIDS2017, highest",0.52,0.517944913584332,True
+4.4,"top-5 Jaccard of XGBoost-LightGBM, UNSW-NB15",0.77,0.7678571428571429,True
+4.4,"rise of between-family RBO with interventional TreeSHAP, lowest",0.02,0.01922464498576084,True
+4.4,"rise of between-family RBO with interventional TreeSHAP, highest",0.05,0.05477385919561528,True
+4.4,largest p of this rise,0.02,0.01953125,True
+4.4,"effect of the output scale, lowest",0.006,0.006447996994555871,True
+4.4,"effect of the output scale, highest",0.023,0.022989368800271602,True
+4.4,"RBO gap, interventional, probability, lowest",0.11,0.113654741965273,True
+4.4,"RBO gap, interventional, probability, highest",0.28,0.2794908469467467,True
+4.4,"RBO gap, permutation importance, lowest",0.16,0.1596539017382612,True
+4.4,"RBO gap, permutation importance, highest",0.32,0.3239741601265994,True
+4.4,"RBO of XGBoost-LightGBM, permutation importance, lowest",0.79,0.7853416107881799,True
+4.4,"RBO of XGBoost-LightGBM, permutation importance, highest",0.86,0.8558792887996762,True
+4.4,"RBO across settings, lowest",0.85,0.8487717470280162,True
+4.4,"RBO across settings, highest",0.93,0.9272337378450456,True
+4.4,"RBO between families, other settings, lowest",0.53,0.5319570383232792,True
+4.4,"RBO between families, other settings, highest",0.73,0.731028653302935,True
+4.5,"RBO A-B, lowest",0.975,0.9745678860795659,True
+4.5,"RBO A-B, highest",0.995,0.9948262047384796,True
+4.5,"largest Holm-adjusted p, RBO and tau",0.010,0.009765625,True
+4.5,"both controls, A-T RBO, NSL-KDD",0.93,0.9337269442336349,True
+4.5,"both controls, A-A RBO, NSL-KDD",0.98,0.9818498391329064,True
+4.5,"both controls, A-T RBO, UNSW-NB15",0.95,0.9493099674340353,True
+4.5,"both controls, A-A RBO, UNSW-NB15",0.98,0.9773974449271339,True
+4.5,"both controls, significant pairs on RBO",7,7.0,True
+4.5,"both controls, significant pairs on tau",8,8.0,True
+4.5,"both controls, DT on NSL-KDD, p for RBO",0.064,0.064453125,True
+4.5,"both controls, after the removal, significant pairs on RBO",8,8.0,True
+4.5,"both controls, after the removal, significant pairs on tau",8,8.0,True
+4.5,"time split, mean accuracy, lowest",0.81,0.8051,True
+4.5,"time split, mean accuracy, highest",0.85,0.85315,True
+4.5,"time split, accuracy of single seeds, lowest",0.79,0.794,True
+4.5,"time split, accuracy of single seeds, highest",0.85,0.8535,True
+4.5,"time split, A-T RBO, lowest",0.85,0.8475723454352785,True
+4.5,"time split, A-T RBO, highest",0.96,0.9552211406610434,True
+4.5,"time split, A-A RBO, lowest",0.95,0.95480105606066,True
+4.5,"time split, A-A RBO, highest",0.99,0.987187459011474,True
+4.5,"time split, as distributed: significant tests, RBO and tau, with and without the controls",16,16.0,True
+4.5,"time split, after the removal: significant tests, RBO and tau, with and without the controls",16,16.0,True
+4.5,"A-T RBO after the removal, NSL-KDD, lowest",0.918,0.9183854723634804,True
+4.5,"A-T RBO after the removal, NSL-KDD, highest",0.938,0.9382387343941232,True
+4.5,"A-T RBO after the removal, UNSW-NB15, lowest",0.920,0.9203756256500764,True
+4.5,"A-T RBO after the removal, UNSW-NB15, highest",0.963,0.9628652109001689,True
+4.5,largest move of a mean of Table 9,0.016,0.015592095975853648,True
+4.5,largest Holm-adjusted p after the removal,0.012,0.01171875,True
+4.6,"per-record top-5 Jaccard, NSL-KDD, lowest",0.69,0.6935490740740741,True
+4.6,"per-record top-5 Jaccard, NSL-KDD, highest",0.81,0.8101703703703704,True
+4.6,"per-record top-5 Jaccard, UNSW-NB15, lowest",0.55,0.5477061287477953,True
+4.6,"per-record top-5 Jaccard, UNSW-NB15, highest",0.81,0.8081496031746033,True
+4.6,"per-record top-5 Jaccard, CICIDS2017, lowest",0.61,0.6072531746031745,True
+4.6,"per-record top-5 Jaccard, CICIDS2017, highest",0.86,0.8559414021164021,True
+4.6,"random, per record, lowest",0.05,0.0526984126984127,True
+4.6,"random, per record, highest",0.07,0.0711230158730159,True
+4.6,"between families, per record, lowest",0.31,0.3091031084656085,True
+4.6,"between families, per record, highest",0.48,0.48085793650793657,True
+4.6,"records below 0.5, DT on UNSW-NB15 (%)",40,40.2,True
+4.7,"RBO for m = 5, lowest",0.81,0.8141124845697353,True
+4.7,"RBO for m = 5, highest",0.98,0.9773810163135138,True
+4.7,pairs whose RBO rose with averaging,11,11.0,True
+4.7,"top-5 Jaccard for m = 5, cases that were not repaired, lowest",0.58,0.5778533635676495,True
+4.7,"top-5 Jaccard for m = 5, cases that were not repaired, highest",0.82,0.8201058201058202,True
+4.7,"z5 of the three separated cases, lowest",2.0,1.9935994023204657,True
+4.7,"z5 of the three separated cases, highest",5.4,5.3838471189732475,True
+4.7,cases with z5 below 0.8,9,9.0,True
+4.7,"moderate gaps, lowest",0.71,0.7087994507203323,True
+4.7,"moderate gaps, highest",0.77,0.7742983107822582,True
+4.7,largest near-tie,0.19,0.19248570675370882,True
+4.7,"rho, top-5 Jaccard within seeds 42-51",0.80,0.7957943811805186,True
+4.7,"p, seeds 42-51",0.002,0.001962285616242262,True
+"Abstract, 4.7","rho, top-5 Jaccard within seeds 52-61",0.83,0.8301238649809404,True
+4.7,"p, seeds 52-61",0.001,0.000831418344902281,True
+"Abstract, 4.7","rho, top-5 Jaccard within seeds 62-71",0.77,0.7746670967243986,True
+4.7,"p, seeds 62-71",0.003,0.0030896521746749,True
+4.7,"Spearman correlation of the fifth and sixth features, near-ties, lowest",0.37,0.3652056209460148,True
+4.7,"Spearman correlation of the fifth and sixth features, near-ties, highest",0.94,0.9395203080680542,True
+4.7,"share of feature pairs with a lower correlation (%), lowest",68,67.8281068524971,True
+4.7,"share of feature pairs with a lower correlation (%), highest",97,96.53092006033184,True
+4.7,"mean top-5 Jaccard on the new seeds, z5 of 1 or more",0.97,0.9666666666666668,True
+4.7,"the same, z5 below 1",0.75,0.7484714873603763,True
+4.7,detector cases on one side in all blocks,11,11.0,True
+4.7,rankings of Table 11 on one side in all blocks,13,13.0,True
+4.7,"z5 of XGB on NSL-KDD, seeds 42-51",0.71,0.7087994507203323,True
+4.7,"z5 of XGB on NSL-KDD, seeds 52-61",1.18,1.1849171399167728,True
+4.7,"z5 of XGB on NSL-KDD, seeds 62-71",1.12,1.1203355717780235,True
+4.7,"z5 of Consensus on UNSW-NB15, seeds 42-51",2.65,2.654601443000321,True
+4.7,"z5 of Consensus on UNSW-NB15, seeds 52-61",0.88,0.882299422796067,True
+4.7,"z5 of Consensus on UNSW-NB15, seeds 62-71",2.08,2.081730209270724,True
+4.7,"z5 of Consensus on CICIDS2017, seeds 42-51",2.06,2.062754658435259,True
+4.7,"z5 of Consensus on CICIDS2017, seeds 52-61",1.48,1.4849033413987407,True
+4.7,"z5 of Consensus on CICIDS2017, seeds 62-71",1.76,1.7647045729362036,True
+4.7,"z5 of Consensus on NSL-KDD, seeds 42-51",1.18,1.1792056636428379,True
+4.7,"z5 of Consensus on NSL-KDD, seeds 52-61",1.48,1.4792405989690274,True
+4.7,"z5 of Consensus on NSL-KDD, seeds 62-71",2.03,2.033175156549951,True
+4.7,"cross-family top-5 Jaccard, single seeds, NSL-KDD",0.42,0.42162698412698413,True
+4.7,"cross-family top-5 Jaccard, five-seed averages, NSL-KDD",0.49,0.48809523809523797,True
+4.7,"cross-family top-5 Jaccard, single seeds, UNSW-NB15",0.45,0.4490740740740741,True
+4.7,"cross-family top-5 Jaccard, five-seed averages, UNSW-NB15",0.39,0.39384920634920634,True
+4.7,"cross-family top-5 Jaccard, single seeds, CICIDS2017",0.48,0.4833333333333332,True
+4.7,"cross-family top-5 Jaccard, five-seed averages, CICIDS2017",0.52,0.5158730158730158,True
+4.7,"consensus, single seeds, NSL-KDD",0.82,0.8169312169312165,True
+4.7,"consensus z5, NSL-KDD",1.2,1.1792056636428379,True
+4.7,"consensus, single seeds, UNSW-NB15",0.87,0.874074074074074,True
+4.7,"consensus z5, UNSW-NB15",2.7,2.654601443000321,True
+4.7,"consensus, single seeds, CICIDS2017",1.00,1.0,True
+4.7,"consensus z5, CICIDS2017",2.1,2.062754658435259,True
+4.7,"consensus RBO, five seeds, lowest",0.97,0.9704255810426742,True
+4.7,"consensus RBO, five seeds, highest",0.99,0.9885394952232995,True
+4.7,"consensus of permuted labels, lowest",0.06,0.0557248677248677,True
+4.7,"consensus of permuted labels, highest",0.08,0.0753902116402116,True
+4.7,"consensus, one permutation per family, three or five seeds, lowest",0.90,0.8977460317460318,True
+4.7,"consensus, one permutation per family, three or five seeds, highest",0.96,0.9577301587301588,True
+4.8,"src_bytes in the top five, NSL-KDD, all detectors",40,40.0,True
+4.8,"dst_bytes in the top five, NSL-KDD, all detectors",40,40.0,True
+4.8,"dst_host_srv_count in the top five, NSL-KDD, DT, XGB, LGBM",30,30.0,True
+4.8,"sttl in the top five, UNSW-NB15, all detectors",40,40.0,True
+4.8,"ct_srv_dst in the top five, UNSW-NB15, all detectors",39,39.0,True
+4.8,"ct_state_ttl in the top five, UNSW-NB15, RF, XGB, LGBM",30,30.0,True
+4.8,"ct_state_ttl in the top five, UNSW-NB15, DT",0,0.0,True
+4.8,"Destination Port in the top five, CICIDS2017, all detectors",40,40.0,True
+4.8,"Bwd Packet Length Std in the top five, CICIDS2017, all detectors",40,40.0,True
+5.2,"top-5 Jaccard, NSL-KDD, lowest",0.62,0.6201058201058202,True
+5.2,"top-5 Jaccard, NSL-KDD, highest",1.00,1.0,True
+5.2,"features that survive every retraining, LightGBM on UNSW-NB15",2,2.0,True
+5.3,"TreeSHAP time of RF (s), lowest",84,84.093,True
+5.3,"TreeSHAP time of RF (s), highest",393,393.327,True
+5.3,training time of RF on CICIDS2017 (s),59,58.898,True
+5.3,TreeSHAP time of the other detectors is at most 12 s (cases),9,9.0,True
+5.3,training time below 12 s (cases),11,11.0,True
+5.4,"DT on NSL-KDD, top-5 Jaccard, path",1.00,1.0,True
+5.4,"the same, interventional",0.60,0.6015873015873016,True
+5.4,"permutation importance against SHAP, same model, top-5 Jaccard, lowest",0.24,0.24007936507936506,True
+5.4,"permutation importance against SHAP, same model, top-5 Jaccard, highest",0.69,0.6857142857142857,True
+3.6,largest relative difference of the rebuilt models (x 10^-5),2.3,2.3325566902459722,True
+3.1,"rows in the training partition, NSL-KDD, test",520,520.0,True
+3.1,"the same with the label, NSL-KDD, test",485,485.0,True
+"3.6, 4.1","test rows removed, NSL-KDD",664,664.0,True
+3.1,"rows in the training partition, UNSW-NB15, test",1065,1065.0,True
+3.1,"the same with the label, UNSW-NB15, test",905,905.0,True
+"3.6, 4.1","test rows removed, UNSW-NB15",1304,1304.0,True
+3.1,"rows in the training partition, CICIDS2017-days, test",4832,4832.0,True
+3.1,"the same with the label, CICIDS2017-days, test",4822,4822.0,True
+"3.6, 4.1","test rows removed, CICIDS2017-days",6034,6034.0,True
+3.1,"rows in the training partition, NSL-KDD, sample T",61,61.0,True
+3.1,"the same with the label, NSL-KDD, sample T",58,58.0,True
+3.1,"rows in the training partition, UNSW-NB15, sample T",39,39.0,True
+3.1,"the same with the label, UNSW-NB15, sample T",37,37.0,True
+3.1,"rows in the training partition, CICIDS2017-days, sample T",11,11.0,True
+3.1,"the same with the label, CICIDS2017-days, sample T",11,11.0,True
